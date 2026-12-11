@@ -28,9 +28,30 @@ export const editorialGuides: EditorialGuide[] = [
     "lastChecked": "2026-12-11",
     "sections": [
       {
-        "heading": "Which Café is this?",
+        "heading": "What does ₱66,000 buy?",
         "body": [
-          "Look for the 149.5 cc engine and five-speed gearbox when comparing a seller’s offer. The Café 400 is a separate, larger motorcycle. A quote for the 400 is a poor price reference for the 150."
+          "MSS Cycle Trading’s listing describes a carbureted, air-cooled single with electric and kick starting. The gearbox has five speeds. If you’re coming from a twist-and-go scooter, spend part of the viewing checking the clutch reach and your left-foot position. Those are the controls you’ll use through every tricycle queue and uphill junction on your commute.",
+          "Treat ₱66,000 as the distributor’s listed price. Ask the branch to itemise the motorcycle, registration and delivery separately. That gives you a usable cash baseline even if you eventually buy on instalment."
+        ]
+      },
+      {
+        "heading": "The detail that matters when you get a puncture",
+        "body": [
+          "Both 17-inch wheels are spoked, and MSS specifies tube-type tyres. The two ends take different sizes. When a shop quotes a replacement, ask whether it includes the matching inner tube, fitting and wheel balancing. A price for the tyre alone can understate the bill.",
+          "On a second-hand Café 150, look at the markings on the tyres actually fitted. If a previous owner has changed the wheels, have a shop identify the rim and tyre combination before ordering the sizes in the catalogue."
+        ]
+      },
+      {
+        "heading": "How far will the 15-litre tank take you?",
+        "body": [
+          "The distributor publishes tank capacity but gives no measured Philippine fuel-consumption figure in its listing. A range estimate needs both. If a seller says the bike does 40 km/L, ask how they measured it and whether the riding was comparable to yours.",
+          "For a useful ownership figure, record the distance and litres across several full-to-full refills. Dividing total kilometres by total litres accounts for heavier traffic days. Leave a reserve when using that result to plan stops."
+        ]
+      },
+      {
+        "heading": "Café 150 or Café 400?",
+        "body": [
+          "The names and retro styling make them easy to group together. For a first purchase, start with how each fits you and how much of your budget remains for ownership. Sit on both, move each out of a parking slot and price a pair of tyres for each model. Those three checks tell you more about living with the bike than a side-by-side photo."
         ]
       }
     ],
@@ -64,9 +85,24 @@ export const editorialGuides: EditorialGuide[] = [
     "lastChecked": "2026-12-11",
     "sections": [
       {
-        "heading": "Why do Easyride 150 prices differ?",
+        "heading": "Start with the letters after ‘150’",
         "body": [
-          "Two listings with CL in the name differ by ₱11,500 in the distributor’s catalog. A listing labelled only Easyride 150 leaves out the detail you need to compare it with a branch offer."
+          "At the same Philippine distributor, the 150CL is listed at ₱54,500 and the 150 CL Fi at ₱66,000. The 150 Fi is ₱82,000, while the 150 P Fi is ₱84,000. The spread between the lowest and highest of these four is ₱29,500. That makes a listing headed simply ‘Easyride 150’ too vague for a price comparison.",
+          "Ask for the exact model name on the sales invoice and a photo of the unit the branch will release. Keep the quoted colour and variant in the same message as the price. That makes it easier to spot a substitution if the branch offers a different unit before release."
+        ]
+      },
+      {
+        "heading": "How a low down payment changes the comparison",
+        "body": [
+          "Suppose a dealer offers the 150 CL Fi for ₱10,000 down and ₱2,800 a month for 36 months. Those example terms add up to ₱110,800 before separately charged fees. Against the ₱66,000 catalogue reference, the difference is ₱44,800. This is a worked example. The distributor does not advertise those financing terms in the listing.",
+          "For a real offer, use the branch’s written cash price for that same unit. Ask whether registration, insurance or processing is already included in the down payment. Count each charge once. Compare the total first, then decide whether the monthly payment fits."
+        ]
+      },
+      {
+        "heading": "Buying a second-hand Easyride",
+        "body": [
+          "Take the complete variant name to the shop you expect to use for servicing. Ask for the price and lead time of a drive belt and routine service parts for that version. A quote for a different Easyride can make an older scooter look cheaper to own than it is.",
+          "If the seller advertises an upgraded unit, ask which original parts come with it and keep the cost of returning it to standard separate from your purchase budget. Compare the used asking price with the same variant’s cash quote, including the work your mechanic identifies."
         ]
       }
     ],
@@ -100,9 +136,24 @@ export const editorialGuides: EditorialGuide[] = [
     "lastChecked": "2026-12-11",
     "sections": [
       {
-        "heading": "Which XL100 specifications does Wheeltek list?",
+        "heading": "What did the XL100 cost in the Philippines?",
         "body": [
-          "The Philippine dealer lists drum brakes at both ends, an 80 mm front drum and a 110 mm rear drum. Both tires are listed as 2.50 × 16. These details help identify the version when comparing a used unit with the dealer listing."
+          "At the December 2019 Philippine launch, the XL100 Regular was reported at ₱31,990 and the Premium at ₱36,990. That ₱5,000 difference helps explain why two old ads can show different prices for what looks like the same moped. Wheeltek’s Philippine product listing today gives specifications and an enquiry form, with no published cash amount.",
+          "For a unit advertised as brand new, ask which trim the branch has on hand, the model year and when the warranty starts. A dated quote for a specific unit is a better buying reference than carrying the 2019 launch figure forward."
+        ]
+      },
+      {
+        "heading": "What ‘automatic’ means on an XL100",
+        "body": [
+          "The Philippine launch model used a single-speed gearbox, centrifugal clutch and chain final drive. You don’t change gears by hand, but the bike still has an external drive chain. That distinction matters if you’re budgeting maintenance by comparison with a belt-drive scooter.",
+          "Wheeltek lists the same 2.50 × 16 tyre size at both ends. Its brake figures differ front to rear, however: 80 mm and 110 mm drums respectively. Give a parts counter the wheel position as well as the model when requesting brake shoes."
+        ]
+      },
+      {
+        "heading": "Will it work for a small delivery business?",
+        "body": [
+          "Weigh a typical load before you shop. Include the rider, box and mounting hardware. A 70 kg rider, an 8 kg box and 30 kg of goods already total 108 kg. The 2019 launch report cited a 130 kg payload. Confirm the rating on the exact bike and the separate limit on its rack before budgeting around that example.",
+          "Take your usual container to the viewing. Check where it sits, whether it leaves the lights visible and whether you can still put the bike on its stand in the space you use at home. For bottled goods or dense stock, weight can become the limit long before the box looks full."
         ]
       }
     ],
@@ -123,6 +174,14 @@ export const editorialGuides: EditorialGuide[] = [
       {
         "label": "Wheeltek XL100 Philippine listing",
         "url": "https://wheeltek.com.ph/vehicles/xl100/"
+      },
+      {
+        "label": "Philippine launch coverage, December 2019",
+        "url": "https://www.topgear.com.ph/moto-sapiens/motorcycle-news/tvs-dazz-prime-xl100-ph-launch-a2634-20191210"
+      },
+      {
+        "label": "MotoPinas report on XL100 Regular and Premium",
+        "url": "https://www.motopinas.com/motorcycle-news/tvs-motor-launches-xl100-and-dazz-prime-starting-at-php32k.html"
       }
     ]
   },
@@ -136,9 +195,24 @@ export const editorialGuides: EditorialGuide[] = [
     "lastChecked": "2026-12-11",
     "sections": [
       {
-        "heading": "What tires and brakes come on the Dazz?",
+        "heading": "Dazz and Dazz Prime: which price applies?",
         "body": [
-          "Wheeltek specifies 14-inch tubeless tires, with an 80/90 front and a 90/80 rear. The front brake is a 200 mm disc and the rear is a 130 mm drum. These sizes are useful when estimating the cost of servicing a used scooter."
+          "The Dazz Prime launched in the Philippines in December 2019 at ₱59,990. Coverage of that event identifies the Prime by features including a covered USB port and storage pockets. Wheeltek’s product page is headed simply ‘Dazz’ and offers a branch enquiry. It does not give a current cash price.",
+          "If a second-hand advert says ‘Prime’, ask for the model year and photos of the actual scooter. Decals are easy to replace. Match the model details in the papers and inspect the features that matter to you before using the Prime launch price as a reference."
+        ]
+      },
+      {
+        "heading": "What to look at on a daily commuter",
+        "body": [
+          "Wheeltek lists a 109.6 cc engine, electric and kick starting, a 5.1-litre fuel tank and different tubeless tyres front and rear. The Philippine launch account describes the Dazz Prime as an automatic scooter. For a rider moving up from a bicycle or manual underbone, try the seating position with your usual shoes and bag before comparing accessories.",
+          "Bring the helmet you use. Check whether it fits in the particular unit’s storage and whether the seat latches without pressure. Photos of an open compartment tell you very little about the fit of a full-face helmet with a spoiler."
+        ]
+      },
+      {
+        "heading": "How to put a fair number on a used Dazz",
+        "body": [
+          "Use a fresh branch quote as your comparison point where available. Then price the specific work the used scooter needs. Wheeltek lists an 80/90-14 front tyre and a 90/80-14 rear, so ask a tyre shop to quote the pair fitted. Ask your mechanic to separate any front disc work from rear drum work on the estimate.",
+          "For example, a ₱5,000 price difference disappears if the lower-priced unit needs ₱5,000 of immediate work. Bring both figures to the negotiation. Service receipts for the actual unit help more than a seller’s assurance that everything is newly replaced."
         ]
       }
     ],
@@ -159,6 +233,10 @@ export const editorialGuides: EditorialGuide[] = [
       {
         "label": "Wheeltek Dazz Philippine listing",
         "url": "https://wheeltek.com.ph/vehicles/dazz/"
+      },
+      {
+        "label": "Philippine launch coverage, December 2019",
+        "url": "https://www.topgear.com.ph/moto-sapiens/motorcycle-news/tvs-dazz-prime-xl100-ph-launch-a2634-20191210"
       }
     ]
   },
