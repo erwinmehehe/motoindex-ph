@@ -1,12 +1,133 @@
 {
   "schemaVersion": 1,
   "sourcePage": "https://doe.gov.ph/data-and-prices/liquid-fuels/retail-pump-prices/price-adjustments",
-  "updatedAt": "2026-11-19T18:59:14Z",
+  "updatedAt": "2026-12-11T16:25:00Z",
   "weeks": [
+    {
+      "weekStart": "2026-11-24",
+      "weekEnd": "2026-11-30",
+      "sourceTitle": "Liquid Fuels Price Adjustment for 24 to 25 November 2026",
+      "sourceUrl": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/Liquid%20Fuels%20Price%20Adjustment%20for%2024%20to%2025%20November%202026.pdf?prefix=dev%2Fmedia",
+      "companies": [
+        {
+          "company": "Shell",
+          "gasoline": -3.0,
+          "diesel": -2.6,
+          "kerosene": -1.6
+        },
+        {
+          "company": "Seaoil",
+          "gasoline": -3.0,
+          "diesel": -2.6,
+          "kerosene": -1.6
+        },
+        {
+          "company": "Petro Gazz",
+          "gasoline": -3.0,
+          "diesel": -2.6,
+          "kerosene": null
+        },
+        {
+          "company": "City Oil",
+          "gasoline": -3.0,
+          "diesel": -2.6,
+          "kerosene": -1.6
+        },
+        {
+          "company": "Petron",
+          "gasoline": -3.0,
+          "diesel": -2.6,
+          "kerosene": -1.6
+        },
+        {
+          "company": "Caltex",
+          "gasoline": -3.0,
+          "diesel": -2.6,
+          "kerosene": -1.6
+        },
+        {
+          "company": "Unioil",
+          "gasoline": -3.0,
+          "diesel": -2.6,
+          "kerosene": null
+        },
+        {
+          "company": "Ecooil",
+          "gasoline": -3.0,
+          "diesel": -2.6,
+          "kerosene": null
+        },
+        {
+          "company": "Filpride",
+          "gasoline": -3.0,
+          "diesel": -2.6,
+          "kerosene": null
+        },
+        {
+          "company": "PTT",
+          "gasoline": -3.0,
+          "diesel": -2.6,
+          "kerosene": null
+        },
+        {
+          "company": "Jetti",
+          "gasoline": -3.0,
+          "diesel": -2.6,
+          "kerosene": null
+        },
+        {
+          "company": "Hebron",
+          "gasoline": -3.0,
+          "diesel": -2.6,
+          "kerosene": null
+        },
+        {
+          "company": "Clean Fuel",
+          "gasoline": -3.0,
+          "diesel": -2.6,
+          "kerosene": null
+        },
+        {
+          "company": "Phoenix",
+          "gasoline": -3.0,
+          "diesel": -2.6,
+          "kerosene": null
+        },
+        {
+          "company": "Flying V",
+          "gasoline": -3.0,
+          "diesel": -2.6,
+          "kerosene": -1.6
+        },
+        {
+          "company": "TPC Energy Corporation",
+          "gasoline": -3.0,
+          "diesel": -2.6,
+          "kerosene": null
+        }
+      ],
+      "summary": {
+        "gasoline": {
+          "min": -3.0,
+          "max": -3.0,
+          "reportingCompanies": 16
+        },
+        "diesel": {
+          "min": -2.6,
+          "max": -2.6,
+          "reportingCompanies": 16
+        },
+        "kerosene": {
+          "min": -1.6,
+          "max": -1.6,
+          "reportingCompanies": 6
+        }
+      }
+    },
     {
       "weekStart": "2026-11-17",
       "weekEnd": "2026-11-23",
-      "sourceTitle": "Price Adjustment of liquid fuels Nov 17-23",
+      "sourceTitle": "Liquid Fuels Price Adjustment for 17 to 23 November 2026",
       "sourceUrl": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/Price%20Adjustments%20Liquid%20Fuels%2017-23%20Nov%202026.pdf?prefix=dev%2Fmedia",
       "companies": [
         {
@@ -127,7 +248,7 @@
     {
       "weekStart": "2026-11-10",
       "weekEnd": "2026-11-16",
-      "sourceTitle": "Price Adjustment of liquid fuels Nov 10-16",
+      "sourceTitle": "Liquid Fuels Price Adjustment for 10 to 16 November 2026",
       "sourceUrl": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/Price%20Adjustments%20Liquid%20Fuel%2010-16%20Nov%202026.pdf?prefix=dev%2Fmedia",
       "companies": [
         {
@@ -242,7 +363,7 @@
     {
       "weekStart": "2026-11-03",
       "weekEnd": "2026-11-09",
-      "sourceTitle": "Price Adjustment of liquid fuels Nov 3-9",
+      "sourceTitle": "Liquid Fuels Price Adjustment for 3 to 9 November 2026",
       "sourceUrl": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/Price%20Adjustment%20of%20liquid%20fuels%20Nov%203-9.pdf?prefix=dev%2Fmedia",
       "companies": [
         {
@@ -810,121 +931,6 @@
         "kerosene": {
           "min": 3.3,
           "max": 3.3,
-          "reportingCompanies": 6
-        }
-      }
-    },
-    {
-      "weekStart": "2026-09-29",
-      "weekEnd": "2026-10-05",
-      "sourceTitle": "Prior Notice on LF Price Adjustments 29 Sep - 5 Oct 2026",
-      "sourceUrl": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/Website%20Posting%20itmsfuel%20Sep%2029-Oct%205.pdf?prefix=dev%2Fmedia",
-      "companies": [
-        {
-          "company": "Filpride",
-          "gasoline": -0.24,
-          "diesel": -7.57,
-          "kerosene": null
-        },
-        {
-          "company": "City Oil",
-          "gasoline": -0.24,
-          "diesel": -7.57,
-          "kerosene": -5.85
-        },
-        {
-          "company": "Shell",
-          "gasoline": -0.3,
-          "diesel": -7.6,
-          "kerosene": -5.9
-        },
-        {
-          "company": "Seaoil",
-          "gasoline": -0.24,
-          "diesel": -7.57,
-          "kerosene": -5.85
-        },
-        {
-          "company": "Total",
-          "gasoline": -0.24,
-          "diesel": -7.57,
-          "kerosene": null
-        },
-        {
-          "company": "Unioil",
-          "gasoline": -0.3,
-          "diesel": -7.6,
-          "kerosene": null
-        },
-        {
-          "company": "Caltex",
-          "gasoline": -0.25,
-          "diesel": -7.6,
-          "kerosene": -5.85
-        },
-        {
-          "company": "Jetti",
-          "gasoline": -0.3,
-          "diesel": -7.6,
-          "kerosene": null
-        },
-        {
-          "company": "Phoenix",
-          "gasoline": -0.25,
-          "diesel": -7.55,
-          "kerosene": null
-        },
-        {
-          "company": "Petron",
-          "gasoline": -0.3,
-          "diesel": -7.6,
-          "kerosene": -5.9
-        },
-        {
-          "company": "PTT",
-          "gasoline": -0.24,
-          "diesel": -7.57,
-          "kerosene": null
-        },
-        {
-          "company": "Ecooil",
-          "gasoline": -0.24,
-          "diesel": -7.57,
-          "kerosene": null
-        },
-        {
-          "company": "Petro Gazz",
-          "gasoline": -0.24,
-          "diesel": -7.57,
-          "kerosene": null
-        },
-        {
-          "company": "Clean Fuel",
-          "gasoline": -0.5,
-          "diesel": -8.0,
-          "kerosene": null
-        },
-        {
-          "company": "Flying V",
-          "gasoline": -0.3,
-          "diesel": -7.6,
-          "kerosene": -5.9
-        }
-      ],
-      "summary": {
-        "gasoline": {
-          "min": -0.5,
-          "max": -0.24,
-          "reportingCompanies": 15
-        },
-        "diesel": {
-          "min": -8.0,
-          "max": -7.55,
-          "reportingCompanies": 15
-        },
-        "kerosene": {
-          "min": -5.9,
-          "max": -5.85,
           "reportingCompanies": 6
         }
       }
