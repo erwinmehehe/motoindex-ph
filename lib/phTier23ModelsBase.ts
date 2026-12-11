@@ -27,7 +27,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 140000, engineCc: 397.2, powerHp: 26.8, torqueNm: 30, curbWeightKg: 150, seatHeightMm: 790, fuelTankL: 13, fuelConsumptionKmL: 20, groundClearanceMm: 160,
     frontTire: "90/90-19", rearTire: "110/80-18", abs: "No ABS confirmed; front disc and rear drum in the referenced specification", colors: ["Green"], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Current Philippine MotorStar Cafe 400 market specification cross-check; MotorStar Philippines brand support is used for ownership verification", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/motorstar/cafe-400/specifications", verifiedAt: "2026-09-19", freshness: "verified", marketStatus: "current",
-    marketPriceSourceLabel: "Current Philippine Cafe 400 market listings", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/motorstar/cafe-400/price", marketPriceCheckedAt: "2026-09-19", transmission: "Manual",
+    marketPriceSourceLabel: "Current Philippine Cafe 400 market listings", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/motorstar/cafe-400/price", marketPriceCheckedAt: "2026-12-11", transmission: "Manual",
     priceContext: "Current Philippine comparison listings agree on a ₱140,000 reference price. MotoIndex did not locate a model-level MotorStar manufacturer page in this verification pass, so confirm stock and final pricing with MotorStar Philippines.",
     summary: "397.2cc retro road bike with a six-speed manual gearbox, 13 L tank and 19/18-inch wheels."
   },
@@ -181,7 +181,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 230000, engineCc: 155, powerHp: 12.0, torqueNm: 12.7, curbWeightKg: 132, seatHeightMm: 785, fuelTankL: 8,
     frontTire: "110/70-12", rearTire: "120/70-12", abs: "ABS", colors: [], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Vespa official Sprint S 150 technical specification with current Philippine market-price cross-check", sourceUrl: "https://www.vespa.com/en_EN/models/sprint/sprint-s-150-4s3v-2026/", verifiedAt: "2026-09-19", freshness: "verified", marketStatus: "current", marketPriceHighPhp: 275000,
-    marketPriceSourceLabel: "Current Philippine Sprint market listing", marketPriceSourceUrl: "https://www.carmudi.com.ph/new-motorcycles/vespa/sprint/specifications/", marketPriceCheckedAt: "2026-09-19", transmission: "Automatic",
+    marketPriceSourceLabel: "Current Philippine Sprint market listing", marketPriceSourceUrl: "https://www.carmudi.com.ph/new-motorcycles/vespa/sprint/specifications/", marketPriceCheckedAt: "2026-12-11", transmission: "Automatic",
     summary: "155cc premium retro scooter with CVT transmission, single-channel front ABS and a 785 mm seat; current Philippine listings span multiple trims."
   },
 
@@ -504,7 +504,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 208888, engineCc: 373.3, powerHp: 39.5, torqueNm: 35, curbWeightKg: 192, seatHeightMm: 800, fuelTankL: 13, groundClearanceMm: 157,
     frontTire: "110/70 R17", rearTire: "150/60 R17", abs: "Twin-channel ABS", colors: ["Aurora Green", "Charcoal Black", "Canyon Red"], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Bajaj Auto Philippines official Dominar D400 specification page with current Philippine price cross-check", sourceUrl: "https://www.bajajauto.com/en-ph/bikes/dominar-d400", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current", transmission: "Manual",
-    marketPriceSourceLabel: "Current Philippine comparison-site price", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/bajaj/dominar-400", marketPriceCheckedAt: "2026-09-09",
+    marketPriceSourceLabel: "Current Philippine comparison-site price", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/bajaj/dominar-400", marketPriceCheckedAt: "2026-12-11",
     summary: "373.3cc sport-touring motorcycle with a six-speed gearbox, twin-channel ABS, 13 L tank and 800 mm seat."
   },
 
@@ -514,7 +514,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 598000, engineCc: 689, powerHp: 72, torqueNm: 67, curbWeightKg: 188, seatHeightMm: 855, fuelTankL: 13, fuelConsumptionKmL: 23.8, groundClearanceMm: 135,
     frontTire: "120/70 ZR17", rearTire: "180/55 ZR17", abs: "ABS", colors: ["Black", "Race Blue", "Anniversary White"], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Current Philippine Yamaha YZF-R7 price and specification reference", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/yamaha/yzf-r7/specifications", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current", transmission: "Manual",
-    marketPriceSourceLabel: "Current Philippine YZF-R7 SRP reference", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/yamaha/yzf-r7", marketPriceCheckedAt: "2026-09-09",
+    marketPriceSourceLabel: "Current Philippine YZF-R7 SRP reference", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/yamaha/yzf-r7", marketPriceCheckedAt: "2026-12-11",
     summary: "689cc sport motorcycle with 72 hp, 67 Nm, ABS, a 855 mm seat, 13 L tank and six-speed manual transmission."
   },
   {
@@ -538,7 +538,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 183900, engineCc: 149, powerHp: 16, torqueNm: 13.7, curbWeightKg: 135, seatHeightMm: 787, fuelTankL: 12, fuelConsumptionKmL: 41.5, groundClearanceMm: 166,
     frontTire: "100/80 R17", rearTire: "130/70 R17", abs: "No ABS confirmed for the current Standard variant; front and rear disc brakes", colors: ["Winning Red"], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Current Philippine Honda CBR150R price, specification and color reference", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/cbr150r/specifications", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current", transmission: "Manual",
-    marketPriceSourceLabel: "Current Philippine CBR150R SRP reference", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/cbr150r", marketPriceCheckedAt: "2026-09-09",
+    marketPriceSourceLabel: "Current Philippine CBR150R SRP reference", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/cbr150r", marketPriceCheckedAt: "2026-12-11",
     summary: "149cc six-speed sport motorcycle with 16 hp, a 787 mm seat, 12 L fuel tank and current Winning Red color listing."
   },
 
@@ -571,7 +571,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 399000, engineCc: 471, powerHp: 45.5, torqueNm: 43.3, curbWeightKg: 191, seatHeightMm: 690, fuelTankL: 11.2, fuelConsumptionKmL: 27, groundClearanceMm: 124,
     frontTire: "130/90-16", rearTire: "150/80-16", abs: "Dual-channel ABS", colors: ["Matte Gunpowder Black Metallic"], searchVolume: 3400, keywordDifficulty: 0,
     sourceLabel: "Current Philippine Honda Rebel 500 price and specification reference", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/rebel", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current", transmission: "Manual",
-    marketPriceSourceLabel: "Current Philippine Rebel 500 SRP reference", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/rebel", marketPriceCheckedAt: "2026-09-09",
+    marketPriceSourceLabel: "Current Philippine Rebel 500 SRP reference", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/rebel", marketPriceCheckedAt: "2026-12-11",
     summary: "471cc parallel-twin cruiser with a six-speed gearbox, dual-channel ABS, low 690 mm seat and 11.2 L fuel tank."
   },
 
@@ -580,7 +580,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 408800, engineCc: 400, powerHp: 38, torqueNm: 40, curbWeightKg: 203, seatHeightMm: 770, fuelTankL: 17.5, groundClearanceMm: 180,
     frontTire: "110/70-17", rearTire: "150/70-14", abs: "Dual-channel ABS with traction control", colors: ["Gray", "Black", "Green", "White"], searchVolume: 7000, keywordDifficulty: 0,
     sourceLabel: "2026 Philippine Zontes 400G launch and locally published specification cross-check", sourceUrl: "https://lifestyleonwheels.com/the-digital-nomads-shield-the-zontes-400g-safe-ride-journey-feature/", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current", transmission: "Automatic",
-    marketPriceSourceLabel: "2026 Zontes 400G Philippine launch price", marketPriceSourceUrl: "https://trafficnetworkph.com/2026-zontes-400g-launches-in-the-philippines/", marketPriceCheckedAt: "2026-09-09",
+    marketPriceSourceLabel: "2026 Zontes 400G Philippine launch price", marketPriceSourceUrl: "https://trafficnetworkph.com/2026-zontes-400g-launches-in-the-philippines/", marketPriceCheckedAt: "2026-12-11",
     summary: "400cc CVT adventure maxi scooter with 38 hp, 40 Nm, 203 kg curb weight, a 770 mm seat, 17.5 L tank, dual-channel ABS and traction control."
   },
   {

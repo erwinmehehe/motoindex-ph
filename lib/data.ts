@@ -171,7 +171,7 @@ export const motorcycles: Motorcycle[] = [
     marketPriceHighPhp: 174900,
     marketPriceSourceLabel: "Traffic Network PH reproduction of Honda Philippines official 2026 release",
     marketPriceSourceUrl: "https://trafficnetworkph.com/ride-the-suv-pride-the-new-honda-adv160/",
-    marketPriceCheckedAt: "2026-09-22",
+    marketPriceCheckedAt: "2026-12-11",
     priceContext: "2026 ADV160 SRP is ₱167,400 for ABS and ₱174,900 for RoadSync. Honda states RoadSync connectivity is exclusive to the RoadSync type; confirm final dealer quote and exact variant before purchase.",
     transmission: "Automatic",
     summary: "Current 157cc adventure-style scooter with a 780 mm seat, 133 kg curb weight, 8.1 L tank, ABS/HSTC and distinct ABS/RoadSync variants."
@@ -206,7 +206,7 @@ export const motorcycles: Motorcycle[] = [
     freshness: "verified",
     marketPriceSourceLabel: "Honda Philippines latest explicit Click160 SRP located (September 2024)",
     marketPriceSourceUrl: "https://www.hondaph.com/motorcycle/news/ready-to-take-on-the-world-step-up-your-game-with-a-sportier-and-more-stylish-the-new-click160",
-    marketPriceCheckedAt: "2026-09-22",
+    marketPriceCheckedAt: "2026-12-11",
     priceContext: "Honda's current 2026 motorcycle catalog still lists Click160, but the latest explicit Honda SRP MotoIndex located is ₱116,900 from September 2024. Treat ₱116,900 as the latest official price reference and confirm the current branch quote before financing.",
     transmission: "Automatic",
     summary: "Current-catalog 157cc automatic commuter scooter weighing 116 kg, with a 778 mm seat, 5.5 L tank, 46.7 km/L WMTC and CBS braking."
@@ -276,7 +276,7 @@ export const motorcycles: Motorcycle[] = [
     marketPriceHighPhp: 155000,
     marketPriceSourceLabel: "Honda Philippines 2026 Standard and RoadSync reference",
     marketPriceSourceUrl: "https://www.hondaph.com/motorcycle/news/filipino-urban-professionals-are-now-choosing-motorcycles-heres-why",
-    marketPriceCheckedAt: "2026-09-22",
+    marketPriceCheckedAt: "2026-12-11",
     priceContext: "Honda's 2026 PCX160 reference separates Standard at ₱133,500 from RoadSync at ₱155,000. RoadSync also changes the braking/electronics package, so compare the exact trim rather than treating the ₱21,500 difference as connectivity alone.",
     transmission: "Automatic",
     summary: "Current 157cc comfort-led maxi-scooter with a 764 mm seat, 131 kg curb weight, 8.1 L tank and distinct Standard/RoadSync variants."
@@ -309,7 +309,7 @@ export const motorcycles: Motorcycle[] = [
     freshness: "verified",
     marketPriceSourceLabel: "Motortrade Philippines current New Mio Fazzio cross-check",
     marketPriceSourceUrl: "https://motortrade.com.ph/motorcycles/yamaha-new-mio-fazzio/",
-    marketPriceCheckedAt: "2026-09-22",
+    marketPriceCheckedAt: "2026-12-11",
     priceContext: "Current new-model reference is ₱93,900. Older dealer inventory may still surface prior Mio Fazzio model codes at a lower published price, so confirm the exact unit and branch quote before financing.",
     transmission: "Automatic",
     summary: "Current 125cc automatic lifestyle scooter with a 750 mm seat, 95 kg curb weight, 5.1 L tank and 12-inch tires."
@@ -344,7 +344,7 @@ export const motorcycles: Motorcycle[] = [
     freshness: "verified",
     marketPriceSourceLabel: "Yamaha Motor Philippines / Motortrade Philippines",
     marketPriceSourceUrl: "https://motortrade.com.ph/motorcycles/mio-gravis-b3u1/",
-    marketPriceCheckedAt: "2026-09-19",
+    marketPriceCheckedAt: "2026-12-11",
     transmission: "Automatic",
     summary: "Current 125cc Yamaha commuter scooter with a 780 mm seat, 102 kg wet weight, 4.2 L tank and 12-inch tubeless tires."
   },
@@ -412,7 +412,7 @@ export const motorcycles: Motorcycle[] = [
     freshness: "verified",
     marketPriceSourceLabel: "Motortrade Philippines",
     marketPriceSourceUrl: "https://motortrade.com.ph/motorcycles/yamaha-tmax-tech-max/",
-    marketPriceCheckedAt: "2026-09-19",
+    marketPriceCheckedAt: "2026-12-11",
     priceContext: "Current Philippine Yamaha product coverage confirms the 560-class TMAX; Motortrade lists the TMAX Tech Max at ₱859,000. Dealer pricing can change.",
     transmission: "Automatic",
     summary: "Current 562cc TMAX Tech Max maxi scooter with an 800 mm seat, 220 kg wet weight, 15 L tank and 15-inch wheels."
@@ -446,7 +446,7 @@ export const motorcycles: Motorcycle[] = [
     freshness: "verified",
     marketPriceSourceLabel: "Honda Philippines last located official CRF150L SRP reference (June 2023)",
     marketPriceSourceUrl: "https://www.hondaph.com/motorcycle/news/looking-for-the-perfect-fathers-day-adventure-hit-the-road-with-the-new-crf150",
-    marketPriceCheckedAt: "2026-09-22",
+    marketPriceCheckedAt: "2026-12-11",
     priceContext: "₱147,900 is the last official Honda Philippines SRP MotoIndex located, published in June 2023. Current 2026 availability and dealer pricing need confirmation. Honda first-party sources also publish conflicting 45.5 and 54.8 km/L fuel figures, so MotoIndex does not treat either as a current fuel-economy claim.",
     transmission: "Manual",
     summary: "Honda Philippines CRF150L reference with a 149cc PGM-FI single, 21/18-inch wheels, 863 mm seat, 285 mm ground clearance and front/rear hydraulic disc brakes; current 2026 availability remains unconfirmed."
@@ -481,7 +481,7 @@ export const motorcycles: Motorcycle[] = [
     freshness: "verified",
     marketPriceSourceLabel: "Honda Philippines",
     marketPriceSourceUrl: "https://www.hondaph.com/motorcycle/news/honda-philippines-unleashes-power-and-innovation-at-the-action-packed-inside-racing-bikefest-2025",
-    marketPriceCheckedAt: "2026-09-19",
+    marketPriceCheckedAt: "2026-12-11",
     priceContext: "Honda Philippines listed the CRF300 Rally at ₱309,900 in its 2025 Philippine off-road lineup. Honda identifies it as the enhanced successor to the CRF250 Rally.",
     transmission: "Manual",
     summary: "Current 286cc Honda dual-sport/adventure model with a 12.8 L tank, 21/18-inch wheels, 885 mm seat and CRF250 Rally predecessor context."
@@ -552,7 +552,7 @@ export const motorcycles: Motorcycle[] = [
     freshness: "verified",
     marketPriceSourceLabel: "Honda Philippines 2026 launch",
     marketPriceSourceUrl: "https://www.hondaph.com/big-bike/news/honda-philippines-launches-three-new-models-elevates-innovation-at-makina-moto-expo-2026",
-    marketPriceCheckedAt: "2026-09-19",
+    marketPriceCheckedAt: "2026-12-11",
     priceContext: "Honda Philippines lists the 2026 CB650R at ₱525,000 for the Standard variant and ₱565,000 for the E-Clutch variant.",
     transmission: "Manual",
     summary: "Current 649cc inline-four naked bike with an 810 mm seat, 2-channel ABS and Standard or E-Clutch Philippine variants."
@@ -594,7 +594,7 @@ export const motorcycles: Motorcycle[] = [
     srp: 59000, engineCc: 109, powerHp: 7.9, torqueNm: 8.91, curbWeightKg: 104, seatHeightMm: 762, fuelTankL: 3.5, fuelConsumptionKmL: 48.4, groundClearanceMm: 148,
     frontTire: "90/90-12", rearTire: "90/100-10", abs: "Combined Braking System (CBS) with drum brakes", colors: ["Neon Pink R", "Black", "Patriot Red", "Shasta White", "Ranger Green R"], searchVolume: 21000, keywordDifficulty: 0,
     sourceLabel: "Honda Philippines NAVi specification and 2026 current catalog", sourceUrl: "https://cms.hondaph.com/files/products/6876164a9f045.pdf", verifiedAt: "2026-09-22", freshness: "verified", marketStatus: "current", transmission: "Automatic",
-    marketPriceSourceLabel: "Honda Philippines current motorcycle catalog", marketPriceSourceUrl: "https://www.hondaph.com/motorcycle/list", marketPriceCheckedAt: "2026-09-22",
+    marketPriceSourceLabel: "Honda Philippines current motorcycle catalog", marketPriceSourceUrl: "https://www.hondaph.com/motorcycle/list", marketPriceCheckedAt: "2026-12-11",
     summary: "109cc automatic mini-motorcycle with CBS, a 762 mm seat, 104 kg curb weight, 3.5 L tank and 48.4 km/L WMTC fuel-consumption figure."
   },
   {
@@ -602,7 +602,7 @@ export const motorcycles: Motorcycle[] = [
     srp: 72500, marketPriceHighPhp: 74700, engineCc: 110, powerHp: 8.9, torqueNm: 9.3, curbWeightKg: 90, seatHeightMm: 742, fuelTankL: 4.2, fuelConsumptionKmL: 58.2, groundClearanceMm: 147,
     frontTire: "80/90-14", rearTire: "90/90-14", abs: "Combined Braking System (CBS); front hydraulic disc and rear drum", colors: ["Fighting Red", "Pearl Sylvestris Gray", "Pearl Nightfall Blue", "Clipper Yellow", "Pearl Arctic White", "Matte Axis Gray Metallic"], searchVolume: 29000, keywordDifficulty: 2,
     sourceLabel: "Honda Philippines BeAT specification sheet with current 2026 Playful/Premium catalog cross-check", sourceUrl: "https://cms.hondaph.com/files/products/650bce64c3201.pdf", verifiedAt: "2026-09-22", freshness: "verified", marketStatus: "current", transmission: "Automatic",
-    marketPriceSourceLabel: "Honda Philippines current motorcycle catalog", marketPriceSourceUrl: "https://www.hondaph.com/motorcycle/list", marketPriceCheckedAt: "2026-09-22",
+    marketPriceSourceLabel: "Honda Philippines current motorcycle catalog", marketPriceSourceUrl: "https://www.hondaph.com/motorcycle/list", marketPriceCheckedAt: "2026-12-11",
     priceContext: "Honda Philippines currently lists the BeAT Playful at ₱72,500 and BeAT Premium at ₱74,700 before temporary promotions or dealer-specific charges.",
     summary: "Current 110cc Honda commuter scooter with 58.2 km/L WMTC fuel economy, a 742 mm seat, 90 kg curb weight, 4.2 L tank, 14-inch tubeless tires and CBS."
   },
@@ -616,7 +616,7 @@ export const motorcycles: Motorcycle[] = [
     marketPriceHighPhp: 90000,
     marketPriceSourceLabel: "Honda Philippines current motorcycle catalog",
     marketPriceSourceUrl: "https://www.hondaph.com/motorcycle/list",
-    marketPriceCheckedAt: "2026-10-03",
+    marketPriceCheckedAt: "2026-12-11",
     priceContext: "Honda Philippines currently lists Click125 Standard at ₱83,000, Smart Edition at ₱87,700 and Click125 Street at ₱90,000. Confirm the exact variant, color, stock and branch quote before financing.",
     transmission: "Automatic",
     summary: "Current 125cc automatic commuter family with Standard, Smart Edition and Street variants, a 769 mm seat, 111 kg base curb weight, 5.5 L tank, 50.3 km/L published fuel economy and CBS."
@@ -630,7 +630,7 @@ export const motorcycles: Motorcycle[] = [
     marketPriceHighPhp: 82400,
     marketPriceSourceLabel: "Philippine comparison site",
     marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/yamaha/mio-gear",
-    marketPriceCheckedAt: "2026-09-30",
+    marketPriceCheckedAt: "2026-12-11",
     transmission: "Automatic",
     summary: "125cc automatic scooter with a 750 mm seat, light curb weight and 14-inch wheels."
   },
@@ -642,7 +642,7 @@ export const motorcycles: Motorcycle[] = [
     sourceLabel: "Suzuki Motorcycles Philippines current Burgman Street 125 EX product reference", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/scooter/burgman-street-125-ex/", verifiedAt: "2026-10-03", freshness: "verified",
     marketPriceSourceLabel: "Suzuki Motorcycles Philippines",
     marketPriceSourceUrl: "https://mc.suzuki.com.ph/motorcycles/scooter/burgman-street-125-ex/",
-    marketPriceCheckedAt: "2026-10-03",
+    marketPriceCheckedAt: "2026-12-11",
     transmission: "Automatic",
     summary: "124cc automatic scooter with a 780 mm seat, 112 kg curb weight and a 5.5 L tank."
   },
@@ -709,7 +709,7 @@ export const motorcycles: Motorcycle[] = [
     srp: 56900, engineCc: 125, powerHp: 9.6, torqueNm: 9.1, curbWeightKg: 113, seatHeightMm: 759, fuelTankL: 8.6, fuelConsumptionKmL: 62.5, groundClearanceMm: 156,
     frontTire: "2.50-18", rearTire: "2.75-18", abs: "No ABS; drum brakes", colors: [], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Honda Philippines TMX125 Alpha 62.5 km/L fuel-efficiency and model reference", sourceUrl: "https://www.hondaph.com/motorcycle/news/making-a-living-riding-solo-with-the-new-honda-tmx125-alpha", verifiedAt: "2026-10-03", freshness: "verified",
-    marketPriceSourceLabel: "Philippine comparison site", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/tmx125-alpha", marketPriceCheckedAt: "2026-09-30", transmission: "Manual",
+    marketPriceSourceLabel: "Philippine comparison site", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/tmx125-alpha", marketPriceCheckedAt: "2026-12-11", transmission: "Manual",
     summary: "125cc business motorcycle with an 8.6 L fuel tank, low seat and simple work-oriented layout."
   },
   {
@@ -727,7 +727,7 @@ export const motorcycles: Motorcycle[] = [
     srp: 173900, engineCc: 149, powerHp: 15.0, torqueNm: 13.8, curbWeightKg: 140, seatHeightMm: 817, fuelTankL: 12.0, fuelConsumptionKmL: 38.0, groundClearanceMm: 181,
     frontTire: "100/80-17", rearTire: "130/70-17", abs: "Single-channel ABS", colors: [], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Independent PH 2026 CB150X price and specification page", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/cb150x/specifications", verifiedAt: "2026-08-25", freshness: "verified",
-    marketPriceSourceLabel: "Philippine comparison site", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/cb150x", marketPriceCheckedAt: "2026-09-30", transmission: "Manual",
+    marketPriceSourceLabel: "Philippine comparison site", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/cb150x", marketPriceCheckedAt: "2026-12-11", transmission: "Manual",
     summary: "149cc road-biased adventure motorcycle with a 12 L tank, upright riding position and 17-inch wheels."
   },
   {
@@ -760,7 +760,7 @@ export const motorcycles: Motorcycle[] = [
     srp: 78900, engineCc: 149, powerHp: 11.08, torqueNm: 11.61, curbWeightKg: 127, seatHeightMm: 782, fuelTankL: 10.3, fuelConsumptionKmL: 44.6, groundClearanceMm: 163,
     frontTire: "80/100-18", rearTire: "90/90-18", abs: "No ABS; drum brakes", colors: ["Black", "Candy Ruby Red"], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Wheeltek current Philippines TMX Supremo specification and indicative-price page", sourceUrl: "https://wheeltek.com.ph/motorcycles/tmx-supremo/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current",
-    marketPriceSourceLabel: "Wheeltek", marketPriceSourceUrl: "https://wheeltek.com.ph/motorcycles/tmx-supremo/", marketPriceCheckedAt: "2026-09-30", transmission: "Manual",
+    marketPriceSourceLabel: "Wheeltek", marketPriceSourceUrl: "https://wheeltek.com.ph/motorcycles/tmx-supremo/", marketPriceCheckedAt: "2026-12-11", transmission: "Manual",
     summary: "149cc work motorcycle with a 10.3 L fuel tank, drum brakes and an upright utility layout."
   },
   {
@@ -768,7 +768,7 @@ export const motorcycles: Motorcycle[] = [
     srp: 96400, engineCc: 114, powerHp: 8.85, torqueNm: 9.5, curbWeightKg: 107, seatHeightMm: 795, fuelTankL: 5.1, groundClearanceMm: 190,
     frontTire: "90/100-16", rearTire: "90/100-16", abs: "No ABS; front disc and rear drum", colors: [], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Wheeltek current Philippines PG-1 specification and indicative-price page", sourceUrl: "https://wheeltek.com.ph/vehicles/pg-1/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current",
-    marketPriceSourceLabel: "Wheeltek", marketPriceSourceUrl: "https://wheeltek.com.ph/vehicles/pg-1/", marketPriceCheckedAt: "2026-09-30", transmission: "Manual",
+    marketPriceSourceLabel: "Wheeltek", marketPriceSourceUrl: "https://wheeltek.com.ph/vehicles/pg-1/", marketPriceCheckedAt: "2026-12-11", transmission: "Manual",
     summary: "114cc motorcycle with 16-inch block-pattern tires, 190 mm ground clearance and a four-speed centrifugal-clutch drivetrain."
   },
   {
@@ -1042,7 +1042,7 @@ export const motorcycles: Motorcycle[] = [
     freshness: "verified",
     marketPriceSourceLabel: "Honda Philippines",
     marketPriceSourceUrl: "https://www.hondaph.com/big-bike/list",
-    marketPriceCheckedAt: "2026-09-20",
+    marketPriceCheckedAt: "2026-12-11",
     priceContext: "Honda Philippines currently lists the CRF1100L Africa Twin at ₱955,000. Confirm variant, stock and final dealer quote before purchase.",
     transmission: "Manual",
     summary: "1,083cc adventure motorcycle in Honda Philippines' current Big Bike catalog, with a listed ₱955,000 SRP."
@@ -1077,7 +1077,7 @@ export const motorcycles: Motorcycle[] = [
     freshness: "verified",
     marketPriceSourceLabel: "Honda Philippines",
     marketPriceSourceUrl: "https://www.hondaph.com/big-bike/list",
-    marketPriceCheckedAt: "2026-09-20",
+    marketPriceCheckedAt: "2026-12-11",
     priceContext: "Honda Philippines currently lists the CB500 Hornet E-Clutch at ₱380,000. Confirm final dealer stock and quote before purchase.",
     transmission: "Manual",
     summary: "471cc naked motorcycle with Honda E-Clutch in the current Philippine Big Bike catalog at a ₱380,000 listed SRP."
@@ -1112,7 +1112,7 @@ export const motorcycles: Motorcycle[] = [
     freshness: "verified",
     marketPriceSourceLabel: "Zigwheels Philippines and Carmudi Philippines",
     marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/yamaha/mt-07/price",
-    marketPriceCheckedAt: "2026-09-20",
+    marketPriceCheckedAt: "2026-12-11",
     priceContext: "Current Philippine motorcycle listings agree on a ₱499,000 SRP. Yamaha Philippines' official dealer network currently surfaces the MT-07; confirm the latest branch quote before purchase.",
     transmission: "Manual",
     summary: "689cc CP2 naked motorcycle currently surfaced by Yamaha Philippines dealers, with a current Philippine listed SRP of ₱499,000."
@@ -1147,7 +1147,7 @@ export const motorcycles: Motorcycle[] = [
     freshness: "verified",
     marketPriceSourceLabel: "Carmudi Philippines",
     marketPriceSourceUrl: "https://www.carmudi.com.ph/new-motorcycles/yamaha/xsr700/price/angeles/",
-    marketPriceCheckedAt: "2026-09-20",
+    marketPriceCheckedAt: "2026-12-11",
     priceContext: "Current Philippine listings surface a ₱539,000 SRP. Yamaha Philippines' official dealer network currently surfaces the XSR700; confirm the latest branch quote before purchase.",
     transmission: "Manual",
     summary: "689cc CP2 retro roadster currently surfaced by Yamaha Philippines dealers, with a current Philippine listed SRP of ₱539,000."
@@ -1217,7 +1217,7 @@ export const motorcycles: Motorcycle[] = [
     freshness: "verified",
     marketPriceSourceLabel: "CFMOTO Philippines",
     marketPriceSourceUrl: "https://www.cfmotoph.com/motorcycle/300nk",
-    marketPriceCheckedAt: "2026-09-19",
+    marketPriceCheckedAt: "2026-12-11",
     transmission: "Manual",
     summary: "292cc naked street bike with a 795 mm seat, 151 kg curb weight, 12.5 L tank and dual-channel ABS."
   },
