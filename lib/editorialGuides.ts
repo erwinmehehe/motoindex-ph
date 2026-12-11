@@ -19,6 +19,150 @@ export type EditorialGuide = {
 
 export const editorialGuides: EditorialGuide[] = [
   {
+    "slug": "motorstar-cafe-150",
+    "kicker": "Philippine buying guide",
+    "title": "MotorStar Café 150 price and specs in the Philippines",
+    "seoTitle": "MotorStar Café 150 price and specs in the Philippines",
+    "description": "MSS Cycle Trading lists the Café 150 at ₱66,000. Its Philippine listing describes a carbureted 149.5 cc engine, five-speed manual gearbox and 15 L fuel tank.",
+    "intro": "MSS Cycle Trading lists the Café 150 at ₱66,000. Its Philippine listing describes a carbureted 149.5 cc engine, five-speed manual gearbox and 15 L fuel tank.",
+    "lastChecked": "2026-12-11",
+    "sections": [
+      {
+        "heading": "Which Café is this?",
+        "body": [
+          "Look for the 149.5 cc engine and five-speed gearbox when comparing a seller’s offer. The Café 400 is a separate, larger motorcycle. A quote for the 400 is a poor price reference for the 150."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What wheels does the Café 150 use?",
+        "answer": "MSS lists spoked wheels with tube-type tires, 110/70-17 at the front and 130/70-17 at the rear. Match both size and construction when pricing replacements."
+      }
+    ],
+    "related": [
+      {
+        "href": "/motorcycles/motorstar/cafe-400",
+        "title": "MotorStar Café 400",
+        "description": "Compare the details before requesting a quote."
+      }
+    ],
+    "sources": [
+      {
+        "label": "MSS Cycle Trading Café 150",
+        "url": "https://msscycletrading.com.ph/product/cafe-150/"
+      }
+    ]
+  },
+  {
+    "slug": "motorstar-easyride-150",
+    "kicker": "Philippine buying guide",
+    "title": "MotorStar Easyride 150 prices by variant in the Philippines",
+    "seoTitle": "MotorStar Easyride 150 prices by variant in the Philippines",
+    "description": "MSS Cycle Trading lists the Easyride 150CL at ₱54,500, the 150 CL Fi at ₱66,000, the 150 Fi at ₱82,000 and the 150 P Fi at ₱84,000. Ask for the complete variant name on a cash quote.",
+    "intro": "MSS Cycle Trading lists the Easyride 150CL at ₱54,500, the 150 CL Fi at ₱66,000, the 150 Fi at ₱82,000 and the 150 P Fi at ₱84,000. Ask for the complete variant name on a cash quote.",
+    "lastChecked": "2026-12-11",
+    "sections": [
+      {
+        "heading": "Why do Easyride 150 prices differ?",
+        "body": [
+          "Two listings with CL in the name differ by ₱11,500 in the distributor’s catalog. A listing labelled only Easyride 150 leaves out the detail you need to compare it with a branch offer."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How should I compare installment offers?",
+        "answer": "Use the written cash price for the exact variant. Add the down payment, every scheduled payment and any separately charged fees before comparing the total with a cash purchase."
+      }
+    ],
+    "related": [
+      {
+        "href": "/tools/motorcycle-loan-calculator",
+        "title": "Motorcycle loan calculator",
+        "description": "Compare the details before requesting a quote."
+      }
+    ],
+    "sources": [
+      {
+        "label": "MSS Cycle Trading MotorStar catalog",
+        "url": "https://msscycletrading.com.ph/product-category/motorstar/"
+      }
+    ]
+  },
+  {
+    "slug": "tvs-xl100",
+    "kicker": "Philippine buying guide",
+    "title": "TVS XL100 in the Philippines: specifications and dealer pricing",
+    "seoTitle": "TVS XL100 in the Philippines: specifications and dealer pricing",
+    "description": "Wheeltek lists a 99.7 cc XL100 with a 4 L tank and 16-inch wheels. Its Philippine product page accepts inquiries and gives no cash price. Ask a branch for the exact version and a dated quote.",
+    "intro": "Wheeltek lists a 99.7 cc XL100 with a 4 L tank and 16-inch wheels. Its Philippine product page accepts inquiries and gives no cash price. Ask a branch for the exact version and a dated quote.",
+    "lastChecked": "2026-12-11",
+    "sections": [
+      {
+        "heading": "Which XL100 specifications does Wheeltek list?",
+        "body": [
+          "The Philippine dealer lists drum brakes at both ends, an 80 mm front drum and a 110 mm rear drum. Both tires are listed as 2.50 × 16. These details help identify the version when comparing a used unit with the dealer listing."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What should a delivery rider check?",
+        "answer": "Ask for the load limit printed in the manual for the exact unit, then account for the rider, rack and cargo. The Philippine listing does not specify a payload figure."
+      }
+    ],
+    "related": [
+      {
+        "href": "/guides/tvs-motorcycle-philippines",
+        "title": "TVS motorcycles in the Philippines",
+        "description": "Compare the details before requesting a quote."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wheeltek XL100 Philippine listing",
+        "url": "https://wheeltek.com.ph/vehicles/xl100/"
+      }
+    ]
+  },
+  {
+    "slug": "tvs-dazz-110",
+    "kicker": "Philippine buying guide",
+    "title": "TVS Dazz 110 in the Philippines: specifications and dealer pricing",
+    "seoTitle": "TVS Dazz 110 in the Philippines: specifications and dealer pricing",
+    "description": "Wheeltek lists the Dazz with a 109.6 cc engine, electric and kick starting, and a 5.1 L tank. The dealer accepts price inquiries without publishing a Philippine cash figure.",
+    "intro": "Wheeltek lists the Dazz with a 109.6 cc engine, electric and kick starting, and a 5.1 L tank. The dealer accepts price inquiries without publishing a Philippine cash figure.",
+    "lastChecked": "2026-12-11",
+    "sections": [
+      {
+        "heading": "What tires and brakes come on the Dazz?",
+        "body": [
+          "Wheeltek specifies 14-inch tubeless tires, with an 80/90 front and a 90/80 rear. The front brake is a 200 mm disc and the rear is a 130 mm drum. These sizes are useful when estimating the cost of servicing a used scooter."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How can I compare a used Dazz with a dealer offer?",
+        "answer": "Request a written cash price and stock confirmation from the branch. For a used example, record the model year and price any tires or brake work it needs before comparing the two totals."
+      }
+    ],
+    "related": [
+      {
+        "href": "/guides/tvs-xl100",
+        "title": "TVS XL100 Philippine guide",
+        "description": "Compare the details before requesting a quote."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wheeltek Dazz Philippine listing",
+        "url": "https://wheeltek.com.ph/vehicles/dazz/"
+      }
+    ]
+  },
+  {
     slug: "motorcycle-helmet-size-guide",
     kicker: "Helmet fit guide",
     title: "Motorcycle helmet size guide for Philippine riders",

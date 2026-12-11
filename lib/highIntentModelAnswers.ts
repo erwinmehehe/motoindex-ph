@@ -36,8 +36,8 @@ const answers: Record<string, HighIntentModelAnswer> = {
     compareLabel: "Compare with ADV160",
   },
   "rusi-classic-250i": {
-    question: "Is the Rusi Classic 250i price dealer-confirmed, and is ABS verified?",
-    answer: "MotoIndex's published Classic 250i figure comes from a third-party Philippine price and specification reference, not a current quote from a Rusi selling branch. The source describes a 250cc manual classic-style bike but does not confirm ABS. Check the exact unit's braking hardware, model year, registration and parts support before paying.",
+    question: "How much is the Rusi Classic 250i in the Philippines?",
+    answer: "The Philippine reference price in our catalog is ₱80,000 for the Classic 250i. It comes from a third-party listing. If a seller advertises a Classic 250, ask for the model year and exact variant before comparing prices. For financing, compare the down payment plus all monthly payments and fees with the branch cash quote. Check the braking hardware on the unit because the price source does not confirm ABS.",
     compareHref: "/motorcycles/motorstar/cafe-400",
     compareLabel: "Compare with MotorStar Cafe 400",
   },
