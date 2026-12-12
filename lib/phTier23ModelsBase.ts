@@ -18,7 +18,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     id: "rusi-classic-250i", make: "Rusi", makeSlug: "rusi", model: "Classic 250i", slug: "classic-250i", generation: "Current", category: "Classic road bike",
     srp: 80000, engineCc: 250, powerHp: 16.8, torqueNm: 17.2, curbWeightKg: 136, seatHeightMm: 790, fuelTankL: 12, fuelConsumptionKmL: 35, groundClearanceMm: 200,
     frontTire: "110/90-17", rearTire: "130/80-17", abs: "ABS equipment is not confirmed in the referenced specification", colors: ["Black"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Kamote.ph current Rusi Classic 250i Philippines price and specification reference", sourceUrl: "https://www.kamote.ph/motorcycle/rusi-classic-250i", verifiedAt, freshness: "verified", marketStatus: "current", transmission: "Manual",
+    sourceLabel: "Kamote.ph current Rusi Classic 250i Philippines price and specification reference", sourceUrl: "https://www.kamote.ph/motorcycle/rusi-classic-250i", verifiedAt: "2026-12-12", freshness: "verified", marketStatus: "current", transmission: "Manual",
     summary: "250cc classic-style manual motorcycle with a 12 L tank, 790 mm seat and 17-inch road tires."
   },
 
