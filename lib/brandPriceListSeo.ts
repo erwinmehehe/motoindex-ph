@@ -21,7 +21,7 @@ export function motorcycleBrandPriceListTitle(brand: string) {
 export function motorcycleBrandPriceListDescription(brand: string, low?: number, high?: number) {
   const keyword = motorcycleBrandPriceListTitle(brand);
   if (low !== undefined && high !== undefined) {
-    return `${keyword}: Compare model prices from ${php(low)} to ${php(high)}, engine sizes, specs and seat heights. Explore model details.`;
+    return `${keyword}: Compare model prices from ${php(low)} to ${php(high)}, engine sizes, specs and seat heights.`;
   }
   // Do not imply that a brand has a verified current lineup when no current models pass publication checks.
   return `${keyword}: Browse model prices, engine sizes, specs and seat heights. Confirm current dealer quotes before buying.`;

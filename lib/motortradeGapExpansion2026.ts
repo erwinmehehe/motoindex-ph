@@ -35,7 +35,7 @@ export const motortradeGapExpansion2026: Motorcycle[] = [
     marketPriceHighPhp: 83900,
     marketPriceSourceLabel: "Zigwheels Philippines current 2026 Standard and S variant reference",
     marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/yamaha/mio-soul-i-125",
-    marketPriceCheckedAt: "2026-10-01",
+    marketPriceCheckedAt: "2026-12-11",
     priceContext: "Current Philippine comparison listings show ₱79,900 for the Standard and ₱83,900 for the S variant. Confirm final branch pricing, stock and the exact variant before financing.",
     transmission: "Automatic",
     summary: "Current dealer-listed 125cc automatic scooter with a 775 mm seat, 96 kg standard-variant curb weight, 4.2 L tank and 14-inch tires."

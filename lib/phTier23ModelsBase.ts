@@ -27,7 +27,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 140000, engineCc: 397.2, powerHp: 26.8, torqueNm: 30, curbWeightKg: 150, seatHeightMm: 790, fuelTankL: 13, fuelConsumptionKmL: 20, groundClearanceMm: 160,
     frontTire: "90/90-19", rearTire: "110/80-18", abs: "No ABS confirmed; front disc and rear drum in the referenced specification", colors: ["Green"], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Current Philippine MotorStar Cafe 400 market specification cross-check; MotorStar Philippines brand support is used for ownership verification", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/motorstar/cafe-400/specifications", verifiedAt: "2026-09-19", freshness: "verified", marketStatus: "current",
-    marketPriceSourceLabel: "Current Philippine Cafe 400 market listings", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/motorstar/cafe-400/price", marketPriceCheckedAt: "2026-09-19", transmission: "Manual",
+    marketPriceSourceLabel: "Current Philippine Cafe 400 market listings", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/motorstar/cafe-400/price", marketPriceCheckedAt: "2026-12-11", transmission: "Manual",
     priceContext: "Current Philippine comparison listings agree on a ₱140,000 reference price. MotoIndex did not locate a model-level MotorStar manufacturer page in this verification pass, so confirm stock and final pricing with MotorStar Philippines.",
     summary: "397.2cc retro road bike with a six-speed manual gearbox, 13 L tank and 19/18-inch wheels."
   },
@@ -170,10 +170,10 @@ export const phTier23Motorcycles: Motorcycle[] = [
 
   {
     id: "vespa-primavera-150", make: "Vespa", makeSlug: "vespa", model: "Primavera 150", slug: "primavera-150", generation: "Current", category: "Retro scooter",
-    srp: 210000, engineCc: 155, powerHp: 12.5, torqueNm: 12.5, curbWeightKg: 130, seatHeightMm: 785, fuelTankL: 8,
+    srp: 218000, engineCc: 155, powerHp: 12.5, torqueNm: 12.5, curbWeightKg: 130, seatHeightMm: 785, fuelTankL: 8,
     frontTire: "110/70-12", rearTire: "120/70-12", abs: "Front-wheel ABS on the current 150-class configuration", colors: [], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Vespa official Primavera 150 technical specification with current Philippine market-price cross-check", sourceUrl: "https://www.vespa.com/en_EN/models/primavera/primavera-150-4s3v-2026/", verifiedAt: "2026-09-19", freshness: "verified", marketStatus: "current", marketPriceHighPhp: 235000,
-    marketPriceSourceLabel: "Current Philippine Primavera market listing", marketPriceSourceUrl: "https://www.carmudi.com.ph/new-motorcycles/vespa/primavera/price/pasig/", marketPriceCheckedAt: "2026-09-19", transmission: "Automatic",
+    sourceLabel: "Vespa official Primavera 150 technical specification with current Philippine market-price cross-check", sourceUrl: "https://www.vespa.com/en_EN/models/primavera/primavera-150-4s3v-2026/", verifiedAt: "2026-09-19", freshness: "verified", marketStatus: "current",
+    marketPriceHighPhp: 268000, marketPriceSourceLabel: "Kuhana Philippine variant price list", marketPriceSourceUrl: "https://kuhana.ph/motorcycles/vespa/primavera", marketPriceCheckedAt: "2026-12-12", transmission: "Automatic",
     summary: "155cc classic Vespa scooter with CVT transmission, a 785 mm seat, 8 L tank and 12-inch tubeless wheels."
   },
   {
@@ -181,7 +181,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 230000, engineCc: 155, powerHp: 12.0, torqueNm: 12.7, curbWeightKg: 132, seatHeightMm: 785, fuelTankL: 8,
     frontTire: "110/70-12", rearTire: "120/70-12", abs: "ABS", colors: [], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Vespa official Sprint S 150 technical specification with current Philippine market-price cross-check", sourceUrl: "https://www.vespa.com/en_EN/models/sprint/sprint-s-150-4s3v-2026/", verifiedAt: "2026-09-19", freshness: "verified", marketStatus: "current", marketPriceHighPhp: 275000,
-    marketPriceSourceLabel: "Current Philippine Sprint market listing", marketPriceSourceUrl: "https://www.carmudi.com.ph/new-motorcycles/vespa/sprint/specifications/", marketPriceCheckedAt: "2026-09-19", transmission: "Automatic",
+    marketPriceSourceLabel: "Current Philippine Sprint market listing", marketPriceSourceUrl: "https://www.carmudi.com.ph/new-motorcycles/vespa/sprint/specifications/", marketPriceCheckedAt: "2026-12-11", transmission: "Automatic",
     summary: "155cc premium retro scooter with CVT transmission, single-channel front ABS and a 785 mm seat; current Philippine listings span multiple trims."
   },
 
@@ -406,7 +406,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 168800, engineCc: 160, powerHp: 15.8, torqueNm: 14.7, curbWeightKg: 137.6, seatHeightMm: 746, fuelTankL: 13, groundClearanceMm: 130,
     frontTire: "110/70-13", rearTire: "130/70-13", abs: "Dual-channel ABS", colors: ["Black", "Gray", "White"], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Bristol Maxxie 160 current model specification with Philippine market cross-check", sourceUrl: "https://www.bikes4sale.com/details/bristol/maxxie-160/maxxie-160/", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current",
-    marketPriceSourceLabel: "Bristol Motorcycle Cebu current dealer listing", marketPriceSourceUrl: "https://www.autoyas.com/PH/Mandaue-City/116217340506470/Bristol-Motorcycle-Cebu", marketPriceCheckedAt: "2026-09-09", transmission: "Automatic",
+    marketPriceSourceLabel: "Bristol Motorcycle Cebu published dealer SRP, August 2026", marketPriceSourceUrl: "https://www.findglocal.com/PH/Mandaue-City/116217340506470/Bristol-Motorcycle-Cebu", marketPriceCheckedAt: "2026-12-12", transmission: "Automatic",
     summary: "160cc urban maxi-style scooter with CVT, dual-channel ABS, a low 746 mm seat, 13 L tank and 13-inch tires."
   },
   {
@@ -414,7 +414,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 128800, engineCc: 125, powerHp: 8.9, torqueNm: 9.5, curbWeightKg: 111, seatHeightMm: 780, fuelTankL: 6.6, fuelConsumptionKmL: 50, groundClearanceMm: 110,
     frontTire: "120/70-12", rearTire: "120/70-12", abs: "Combined braking system (CBS); no ABS asserted", colors: [], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Bristol Basilica 125 current model specification with Philippine market cross-check", sourceUrl: "https://www.bikes4sale.com/details/bristol/basilica/basilica/", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current",
-    marketPriceSourceLabel: "Bristol Motorcycle Cebu current dealer listing", marketPriceSourceUrl: "https://www.autoyas.com/PH/Mandaue-City/116217340506470/Bristol-Motorcycle-Cebu", marketPriceCheckedAt: "2026-09-09", transmission: "Automatic",
+    marketPriceSourceLabel: "Bristol Motorcycle Cebu published dealer SRP, August 2026", marketPriceSourceUrl: "https://www.findglocal.com/PH/Mandaue-City/116217340506470/Bristol-Motorcycle-Cebu", marketPriceCheckedAt: "2026-12-12", transmission: "Automatic",
     summary: "125cc retro automatic scooter with CBS, a 780 mm seat, 6.6 L tank, 12-inch tires and an approximately 111 kg kerb weight."
   },
   {
@@ -429,18 +429,18 @@ export const phTier23Motorcycles: Motorcycle[] = [
 
   {
     id: "honda-x-adv", make: "Honda", makeSlug: "honda", model: "X-ADV", slug: "x-adv", generation: "Current Philippine model", category: "Adventure scooter",
-    srp: 1170000, engineCc: 745, powerHp: 57.8, torqueNm: 69, curbWeightKg: 237, seatHeightMm: 820, fuelTankL: 13.2, fuelConsumptionKmL: 28.3, groundClearanceMm: 162,
+    srp: 850000, engineCc: 745, powerHp: 57.8, torqueNm: 69, curbWeightKg: 237, seatHeightMm: 820, fuelTankL: 13.2, fuelConsumptionKmL: 28.3, groundClearanceMm: 162,
     frontTire: "120/70 R17", rearTire: "160/60 R15", abs: "2-channel ABS", colors: ["Matte Ballistic Black Metallic", "Iridium Gray Metallic", "Puco Blue"], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Honda Philippines current X-ADV official specification sheet", sourceUrl: "https://www.hondaph.com/honda-bigbikes/files/products/675164fa0742a.pdf", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current",
-    marketPriceSourceLabel: "Honda Philippines current X-ADV official price/specification sheet", marketPriceSourceUrl: "https://www.hondaph.com/honda-bigbikes/files/products/69dca8e80ca1c.pdf", marketPriceCheckedAt: "2026-09-09", transmission: "Automatic",
+    marketPriceSourceLabel: "Honda Philippines big-bike catalogue", marketPriceSourceUrl: "https://www.hondaph.com/big-bike/list", marketPriceCheckedAt: "2026-12-12", transmission: "Automatic",
     summary: "745cc parallel-twin adventure scooter with six-speed DCT, 2-channel ABS, 28.3 km/L WMTC fuel consumption and a 820 mm seat."
   },
   {
     id: "kawasaki-ninja-zx-4rr", make: "Kawasaki", makeSlug: "kawasaki", model: "Ninja ZX-4RR", slug: "ninja-zx-4rr", generation: "Current Philippine model", category: "Sport bike",
-    srp: 499000, engineCc: 401, powerHp: 76.43, torqueNm: 39.6, curbWeightKg: 188, seatHeightMm: 800, fuelTankL: 15, fuelConsumptionKmL: 19.6, groundClearanceMm: 135,
+    srp: 505000, engineCc: 401, powerHp: 76.43, torqueNm: 39.6, curbWeightKg: 188, seatHeightMm: 800, fuelTankL: 15, fuelConsumptionKmL: 19.6, groundClearanceMm: 135,
     frontTire: "120/70 ZR17", rearTire: "160/60 ZR17", abs: "ABS", colors: [], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Kawasaki Leisure Bikes Philippines current Ninja ZX-4RR specification and MSRP", sourceUrl: "https://kawasakileisurebikes.ph/motorcycles/supersports/ninja-zx-4rr/", verifiedAt: "2026-09-20", freshness: "verified", marketStatus: "current",
-    marketPriceSourceLabel: "Kawasaki Philippines current MSRP", marketPriceSourceUrl: "https://kawasakileisurebikes.ph/motorcycles/supersports/ninja-zx-4rr/", marketPriceCheckedAt: "2026-09-20", transmission: "Manual",
+    marketPriceSourceLabel: "Kawasaki Philippines model price", marketPriceSourceUrl: "https://www.kawasaki-lifestyle.com/en/motorcycles/ninja/ninja-zx-4rr-2026.html", marketPriceCheckedAt: "2026-12-12", transmission: "Manual",
     summary: "401cc inline-four supersport with 76.43 hp, an 800 mm seat, 188 kg curb mass and 15 L fuel tank."
   },
   {
@@ -448,15 +448,14 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 165000, engineCc: 292.4, powerHp: 29, torqueNm: 25.3, curbWeightKg: 165, seatHeightMm: 780, fuelTankL: 12, groundClearanceMm: 135,
     frontTire: "110/70 R17", rearTire: "140/60 R17", abs: "Continental dual-channel ABS", colors: ["Nebula Black", "Turquoise Blue"], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "CFMOTO Philippines 300SR official product specification", sourceUrl: "https://www.cfmoto.ph/product/300sr/", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current",
-    marketPriceSourceLabel: "Current Philippine 2026 market listing", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/cfmoto/300sr", marketPriceCheckedAt: "2026-09-09", transmission: "Manual",
+    marketPriceSourceLabel: "Zigwheels Philippines 300SR Standard listing", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/cfmoto/300sr/standard", marketPriceCheckedAt: "2026-12-12", transmission: "Manual",
     summary: "292.4cc single-cylinder sport bike with 29 hp, 25.3 Nm, a 780 mm seat and dual-channel ABS."
   },
   {
     id: "royal-enfield-shotgun-650", make: "Royal Enfield", makeSlug: "royal-enfield", model: "Shotgun 650", slug: "shotgun-650", generation: "Current Philippine model", category: "Classic road bike",
     srp: 429000, engineCc: 648, powerHp: 46.4, torqueNm: 52.3, curbWeightKg: 240, seatHeightMm: 795, fuelTankL: 13.8, fuelConsumptionKmL: 22, groundClearanceMm: 140,
     frontTire: "100/90-18", rearTire: "150/70 R17", abs: "Dual-channel ABS", colors: ["Stencil White", "Sheet Metal Grey", "Drill Green", "Plasma Blue"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Royal Enfield Philippines Shotgun 650 current campaign and official specification", sourceUrl: "https://www.royalenfield.com/ph/en/motorcycles/shotgun-650/campaign/", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current",
-    marketPriceHighPhp: 445000, marketPriceSourceLabel: "Current Philippine variant price reference", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/royal-enfield/shotgun-650/faq/what-is-the-price-of-royal-enfield-shotgun-650", marketPriceCheckedAt: "2026-09-09", transmission: "Manual",
+    sourceLabel: "Royal Enfield Philippines Shotgun 650 current campaign and official specification", sourceUrl: "https://www.royalenfield.com/ph/en/motorcycles/shotgun-650/campaign/", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current", marketPriceHighPhp: 445000, marketPriceSourceLabel: "Kuhana Philippine variant price list", marketPriceSourceUrl: "https://kuhana.ph/motorcycles/royal-enfield/shotgun-650", marketPriceCheckedAt: "2026-12-12", transmission: "Manual",
     summary: "648cc parallel-twin roadster with 46.4 hp, 52.3 Nm, a 795 mm seat, 13.8 L tank and modular solo-or-pillion styling."
   },
 
@@ -471,18 +470,18 @@ export const phTier23Motorcycles: Motorcycle[] = [
   },
   {
     id: "honda-cbr650r", make: "Honda", makeSlug: "honda", model: "CBR650R", slug: "cbr650r", generation: "Current Philippine model", category: "Sport bike",
-    srp: 554000, marketPriceHighPhp: 594000, engineCc: 649, powerHp: 93.8, torqueNm: 63, curbWeightKg: 208, seatHeightMm: 810, fuelTankL: 15.4, fuelConsumptionKmL: 20.9, groundClearanceMm: 130,
+    srp: 555000, engineCc: 649, powerHp: 93.8, torqueNm: 63, curbWeightKg: 208, seatHeightMm: 810, fuelTankL: 15.4, fuelConsumptionKmL: 20.9, groundClearanceMm: 130,
     frontTire: "120/70 ZR17", rearTire: "180/55 ZR17", abs: "2-channel ABS", colors: ["Grand Prix Red", "Matte Gunpowder Black Metallic"], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Honda Philippines official CBR650R specification sheet; price range checked separately", sourceUrl: "https://www.hondaph.com/honda-bigbikes/files/products/65faa98599e4d.pdf", verifiedAt: "2026-09-22", freshness: "verified", marketStatus: "current", transmission: "Manual",
-    marketPriceSourceLabel: "Current Philippine Standard/E-Clutch variant pricing", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/cbr650r", marketPriceCheckedAt: "2026-09-09",
+    marketPriceHighPhp: 595000, marketPriceSourceLabel: "Kuhana Philippine variant price list", marketPriceSourceUrl: "https://kuhana.ph/motorcycles/honda/cbr650r", marketPriceCheckedAt: "2026-12-12",
     summary: "649cc inline-four sport motorcycle with 2-channel ABS, 810 mm seat, 15.4 L tank and Standard/E-Clutch price range."
   },
   {
     id: "kawasaki-ninja-zx-25r", alsoKnownAs: ["Kawasaki ZX-25R", "ZX25R"], make: "Kawasaki", makeSlug: "kawasaki", model: "Ninja ZX-25R", slug: "ninja-zx-25r", generation: "Current Philippine model", category: "Sport bike",
-    srp: 406000, marketPriceHighPhp: 442000, engineCc: 250, powerHp: 43.58, torqueNm: 21.2, curbWeightKg: 183, seatHeightMm: 785, fuelTankL: 15,
+    srp: 406000, engineCc: 250, powerHp: 43.58, torqueNm: 21.2, curbWeightKg: 183, seatHeightMm: 785, fuelTankL: 15,
     frontTire: "110/70 R17", rearTire: "150/60 R17", abs: "ABS", colors: [], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Kawasaki Leisure Bikes Philippines official Ninja ZX-25R Standard specification and MSRP", sourceUrl: "https://kawasakileisurebikes.ph/motorcycles/supersports/ninja-zx-25r-standard/", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current", transmission: "Manual",
-    marketPriceSourceLabel: "Kawasaki Philippines Standard/SE model pricing", marketPriceSourceUrl: "https://kawasakileisurebikes.ph/motorcycles/supersports/ninja-zx-25r/", marketPriceCheckedAt: "2026-09-09",
+    marketPriceHighPhp: 442000, marketPriceSourceLabel: "Kawasaki Philippines model price", marketPriceSourceUrl: "https://www.kawasaki-lifestyle.com/en/motorcycles/ninja/ninja-zx-25r-2024.html", marketPriceCheckedAt: "2026-12-12",
     summary: "250cc inline-four supersport with a 785 mm seat, 15 L tank and Philippine Standard/SE price range."
   },
   {
@@ -504,7 +503,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 208888, engineCc: 373.3, powerHp: 39.5, torqueNm: 35, curbWeightKg: 192, seatHeightMm: 800, fuelTankL: 13, groundClearanceMm: 157,
     frontTire: "110/70 R17", rearTire: "150/60 R17", abs: "Twin-channel ABS", colors: ["Aurora Green", "Charcoal Black", "Canyon Red"], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Bajaj Auto Philippines official Dominar D400 specification page with current Philippine price cross-check", sourceUrl: "https://www.bajajauto.com/en-ph/bikes/dominar-d400", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current", transmission: "Manual",
-    marketPriceSourceLabel: "Current Philippine comparison-site price", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/bajaj/dominar-400", marketPriceCheckedAt: "2026-09-09",
+    marketPriceSourceLabel: "Current Philippine comparison-site price", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/bajaj/dominar-400", marketPriceCheckedAt: "2026-12-11",
     summary: "373.3cc sport-touring motorcycle with a six-speed gearbox, twin-channel ABS, 13 L tank and 800 mm seat."
   },
 
@@ -514,7 +513,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 598000, engineCc: 689, powerHp: 72, torqueNm: 67, curbWeightKg: 188, seatHeightMm: 855, fuelTankL: 13, fuelConsumptionKmL: 23.8, groundClearanceMm: 135,
     frontTire: "120/70 ZR17", rearTire: "180/55 ZR17", abs: "ABS", colors: ["Black", "Race Blue", "Anniversary White"], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Current Philippine Yamaha YZF-R7 price and specification reference", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/yamaha/yzf-r7/specifications", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current", transmission: "Manual",
-    marketPriceSourceLabel: "Current Philippine YZF-R7 SRP reference", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/yamaha/yzf-r7", marketPriceCheckedAt: "2026-09-09",
+    marketPriceSourceLabel: "Current Philippine YZF-R7 SRP reference", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/yamaha/yzf-r7", marketPriceCheckedAt: "2026-12-11",
     summary: "689cc sport motorcycle with 72 hp, 67 Nm, ABS, a 855 mm seat, 13 L tank and six-speed manual transmission."
   },
   {
@@ -522,7 +521,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 718000, engineCc: 1043, powerHp: 142, torqueNm: 111, curbWeightKg: 234, seatHeightMm: 820, fuelTankL: 19, groundClearanceMm: 135,
     frontTire: "120/70 ZR17", rearTire: "190/50 ZR17", abs: "ABS with traction-control rider aids", colors: ["Green"], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Kawasaki Leisure Bikes Philippines official Ninja 1000SX specification and MSRP", sourceUrl: "https://kawasakileisurebikes.ph/motorcycles/sports/ninja-1000/", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current", transmission: "Manual",
-    marketPriceSourceLabel: "Kawasaki Philippines current MSRP", marketPriceSourceUrl: "https://kawasakileisurebikes.ph/motorcycles/sports/ninja-1000/", marketPriceCheckedAt: "2026-09-09",
+    marketPriceSourceLabel: "YugaMoto Philippine Ninja 1000 price reference", marketPriceSourceUrl: "https://moto.yugatech.com/motorcycle/kawasaki-motorcycle-price-list-philippines-2026/", marketPriceCheckedAt: "2026-12-12",
     summary: "1043cc inline-four sport-tourer with 142 hp, 111 Nm, a 19 L tank, 820 mm seat and six-speed manual transmission."
   },
   {
@@ -538,7 +537,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 183900, engineCc: 149, powerHp: 16, torqueNm: 13.7, curbWeightKg: 135, seatHeightMm: 787, fuelTankL: 12, fuelConsumptionKmL: 41.5, groundClearanceMm: 166,
     frontTire: "100/80 R17", rearTire: "130/70 R17", abs: "No ABS confirmed for the current Standard variant; front and rear disc brakes", colors: ["Winning Red"], searchVolume: 0, keywordDifficulty: 0,
     sourceLabel: "Current Philippine Honda CBR150R price, specification and color reference", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/cbr150r/specifications", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current", transmission: "Manual",
-    marketPriceSourceLabel: "Current Philippine CBR150R SRP reference", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/cbr150r", marketPriceCheckedAt: "2026-09-09",
+    marketPriceSourceLabel: "Current Philippine CBR150R SRP reference", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/cbr150r", marketPriceCheckedAt: "2026-12-11",
     summary: "149cc six-speed sport motorcycle with 16 hp, a 787 mm seat, 12 L fuel tank and current Winning Red color listing."
   },
 
@@ -547,23 +546,23 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 335000, engineCc: 373, powerHp: 43.5, torqueNm: 37, curbWeightKg: 170, seatHeightMm: 824, fuelTankL: 13.7, groundClearanceMm: 158,
     frontTire: "110/70 ZR17", rearTire: "150/60 ZR17", abs: "Cornering ABS with Supermoto mode", colors: ["Blue", "Orange"], searchVolume: 10000, keywordDifficulty: 0,
     sourceLabel: "KTM Philippines official RC 390 model page and technical specification", sourceUrl: "https://www.ktm.com/en-ph/models/supersport/2022-ktm-rc-390.html", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current", transmission: "Manual",
-    marketPriceSourceLabel: "KTM Philippines official base price", marketPriceSourceUrl: "https://www.ktm.com/en-ph/models/supersport/2022-ktm-rc-390.html", marketPriceCheckedAt: "2026-09-09",
+    marketPriceSourceLabel: "Kuhana Philippine variant price list", marketPriceSourceUrl: "https://kuhana.ph/motorcycles/ktm/rc-390", marketPriceCheckedAt: "2026-12-12",
     summary: "373cc single-cylinder sport motorcycle with 43.5 hp, 37 Nm, cornering ABS, an 824 mm seat and six-speed transmission."
   },
   {
     id: "honda-gold-wing", alsoKnownAs: ["Honda Goldwing", "Gold Wing 1800"], make: "Honda", makeSlug: "honda", model: "Gold Wing", slug: "gold-wing", generation: "Current Philippine listing", category: "Luxury touring",
-    srp: 2050000, marketPriceHighPhp: 2100000, engineCc: 1833, powerHp: 125.3, torqueNm: 171, curbWeightKg: 385, seatHeightMm: 745, fuelTankL: 21.1, groundClearanceMm: 130,
+    srp: 2050000, engineCc: 1833, powerHp: 125.3, torqueNm: 171, curbWeightKg: 385, seatHeightMm: 745, fuelTankL: 21.1, groundClearanceMm: 130,
     frontTire: "130/70 R18", rearTire: "200/55 R16", abs: "Dual combined ABS; airbag equipment depends on variant", colors: [], searchVolume: 5100, keywordDifficulty: 0,
     sourceLabel: "Current Philippine Honda Gold Wing specification and variant reference", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/gold-wing/standard", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current", transmission: "Automatic",
-    marketPriceSourceLabel: "Current Philippine Standard and 50th Anniversary DCT pricing", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/gold-wing/standard", marketPriceCheckedAt: "2026-09-09",
+    marketPriceHighPhp: 2100000, marketPriceSourceLabel: "Kuhana Philippine variant price list", marketPriceSourceUrl: "https://kuhana.ph/motorcycles/honda/gold-wing", marketPriceCheckedAt: "2026-12-12",
     summary: "1833cc flat-six luxury tourer with seven-speed DCT, 171 Nm, integrated luggage, a 745 mm seat and variant-dependent airbag equipment."
   },
   {
     id: "honda-rebel-1100", alsoKnownAs: ["Honda Rebel1100"], make: "Honda", makeSlug: "honda", model: "Rebel 1100", slug: "rebel-1100", generation: "2025 Philippine model", category: "Cruiser",
-    srp: 665000, engineCc: 1084, powerHp: 87.2, torqueNm: 98, curbWeightKg: 237, seatHeightMm: 709, fuelTankL: 13.6, fuelConsumptionKmL: 20.1, groundClearanceMm: 120,
+    srp: 670000, engineCc: 1084, powerHp: 87.2, torqueNm: 98, curbWeightKg: 237, seatHeightMm: 709, fuelTankL: 13.6, fuelConsumptionKmL: 20.1, groundClearanceMm: 120,
     frontTire: "130/70 B18", rearTire: "180/65 B16", abs: "2-channel ABS", colors: ["Matte Ballistic Black Metallic", "Pearl Hawkeye Blue"], searchVolume: 3500, keywordDifficulty: 0,
     sourceLabel: "Honda Philippines Rebel 1100 2025 model specification sheet", sourceUrl: "https://www.hondaph.com/honda-bigbikes/files/products/69dd92a7e9f6e.pdf", verifiedAt: "2026-09-22", freshness: "verified", marketStatus: "current", transmission: "Automatic",
-    marketPriceSourceLabel: "Current Philippine Rebel 1100 starting-price reference", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/rebel-1100", marketPriceCheckedAt: "2026-09-09",
+    marketPriceSourceLabel: "Kuhana Philippine variant price list", marketPriceSourceUrl: "https://kuhana.ph/motorcycles/honda/rebel-1100", marketPriceCheckedAt: "2026-12-12",
     summary: "1084cc parallel-twin cruiser with six-speed DCT, 98 Nm, a 709 mm seat, 237 kg curb weight and 2-channel ABS."
   },
   {
@@ -571,7 +570,7 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 399000, engineCc: 471, powerHp: 45.5, torqueNm: 43.3, curbWeightKg: 191, seatHeightMm: 690, fuelTankL: 11.2, fuelConsumptionKmL: 27, groundClearanceMm: 124,
     frontTire: "130/90-16", rearTire: "150/80-16", abs: "Dual-channel ABS", colors: ["Matte Gunpowder Black Metallic"], searchVolume: 3400, keywordDifficulty: 0,
     sourceLabel: "Current Philippine Honda Rebel 500 price and specification reference", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/rebel", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current", transmission: "Manual",
-    marketPriceSourceLabel: "Current Philippine Rebel 500 SRP reference", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/rebel", marketPriceCheckedAt: "2026-09-09",
+    marketPriceSourceLabel: "Current Philippine Rebel 500 SRP reference", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/rebel", marketPriceCheckedAt: "2026-12-11",
     summary: "471cc parallel-twin cruiser with a six-speed gearbox, dual-channel ABS, low 690 mm seat and 11.2 L fuel tank."
   },
 
@@ -580,15 +579,15 @@ export const phTier23Motorcycles: Motorcycle[] = [
     srp: 408800, engineCc: 400, powerHp: 38, torqueNm: 40, curbWeightKg: 203, seatHeightMm: 770, fuelTankL: 17.5, groundClearanceMm: 180,
     frontTire: "110/70-17", rearTire: "150/70-14", abs: "Dual-channel ABS with traction control", colors: ["Gray", "Black", "Green", "White"], searchVolume: 7000, keywordDifficulty: 0,
     sourceLabel: "2026 Philippine Zontes 400G launch and locally published specification cross-check", sourceUrl: "https://lifestyleonwheels.com/the-digital-nomads-shield-the-zontes-400g-safe-ride-journey-feature/", verifiedAt: "2026-09-09", freshness: "verified", marketStatus: "current", transmission: "Automatic",
-    marketPriceSourceLabel: "2026 Zontes 400G Philippine launch price", marketPriceSourceUrl: "https://trafficnetworkph.com/2026-zontes-400g-launches-in-the-philippines/", marketPriceCheckedAt: "2026-09-09",
+    marketPriceSourceLabel: "2026 Zontes 400G Philippine launch price", marketPriceSourceUrl: "https://trafficnetworkph.com/2026-zontes-400g-launches-in-the-philippines/", marketPriceCheckedAt: "2026-12-11",
     summary: "400cc CVT adventure maxi scooter with 38 hp, 40 Nm, 203 kg curb weight, a 770 mm seat, 17.5 L tank, dual-channel ABS and traction control."
   },
   {
     id: "kawasaki-ninja-h2", alsoKnownAs: ["Kawasaki H2", "Ninja H2", "Kawasaki Ninja H2"], make: "Kawasaki", makeSlug: "kawasaki", model: "Ninja H2 Carbon", slug: "ninja-h2", generation: "Current Philippine H2 Carbon listing", category: "Hypersport",
-    srp: 1855000, engineCc: 998, powerHp: 231, torqueNm: 141.7, curbWeightKg: 238, seatHeightMm: 825, fuelTankL: 17, groundClearanceMm: 130,
+    srp: 1917200, engineCc: 998, powerHp: 231, torqueNm: 141.7, curbWeightKg: 238, seatHeightMm: 825, fuelTankL: 17, groundClearanceMm: 130,
     frontTire: "120/70 R17", rearTire: "200/55 R17", abs: "KIBS ABS with traction control and launch-control equipment", colors: ["Mirror Coated Matte Spark Black / Candy Flat Blazed Green"], searchVolume: 6400, keywordDifficulty: 0,
     sourceLabel: "Kawasaki Leisure Bikes Philippines current Ninja H2 Carbon specification and MSRP", sourceUrl: "https://www.kawasakileisurebikes.ph/motorcycles/supersports/ninja-h2-carbon/", verifiedAt: "2026-09-20", freshness: "verified", marketStatus: "current", transmission: "Manual",
-    marketPriceSourceLabel: "Kawasaki Philippines current MSRP", marketPriceSourceUrl: "https://www.kawasakileisurebikes.ph/motorcycles/supersports/ninja-h2-carbon/", marketPriceCheckedAt: "2026-09-20",
+    marketPriceSourceLabel: "Kawasaki Philippines Ninja H2 Carbon price", marketPriceSourceUrl: "https://www.kawasaki-lifestyle.com/en/motorcycles/ninja/ninja-h2-carbon-2025.html", marketPriceCheckedAt: "2026-12-12",
     summary: "Current Philippine Ninja H2 Carbon with a 998cc supercharged inline-four, 231 hp, 141.7 Nm, 238 kg curb weight, an 825 mm seat and KIBS ABS."
   },
 

@@ -19,6 +19,360 @@ export type EditorialGuide = {
 
 export const editorialGuides: EditorialGuide[] = [
   {
+    "slug": "motorstar-cafe-150",
+    "kicker": "Philippine buying guide",
+    "title": "MotorStar Café 150 Price Philippines",
+    "seoTitle": "MotorStar Café 150 Price Philippines",
+    "description": "MSS Cycle Trading lists the MotorStar Café 150 at ₱66,000. See what the price covers, from its 149.5 cc engine to its five-speed gearbox and 15-litre tank.",
+    "intro": "MSS Cycle Trading lists the Café 150 at ₱66,000. Its Philippine listing describes a carbureted 149.5 cc engine, five-speed manual gearbox and 15 L fuel tank.",
+    "lastChecked": "2026-12-11",
+    "sections": [
+      {
+        "heading": "What does ₱66,000 buy?",
+        "body": [
+          "MSS Cycle Trading’s listing describes a carbureted, air-cooled single with electric and kick starting. The gearbox has five speeds. If you’re coming from a twist-and-go scooter, spend part of the viewing checking the clutch reach and your left-foot position. Those are the controls you’ll use through every tricycle queue and uphill junction on your commute.",
+          "Treat ₱66,000 as the distributor’s listed price. Ask the branch to itemise the motorcycle, registration and delivery separately. That gives you a usable cash baseline even if you eventually buy on instalment."
+        ]
+      },
+      {
+        "heading": "The detail that matters when you get a puncture",
+        "body": [
+          "Both 17-inch wheels are spoked, and MSS specifies tube-type tyres. The two ends take different sizes. When a shop quotes a replacement, ask whether it includes the matching inner tube, fitting and wheel balancing. A price for the tyre alone can understate the bill.",
+          "On a second-hand Café 150, look at the markings on the tyres actually fitted. If a previous owner has changed the wheels, have a shop identify the rim and tyre combination before ordering the sizes in the catalogue."
+        ]
+      },
+      {
+        "heading": "How far will the 15-litre tank take you?",
+        "body": [
+          "The distributor publishes tank capacity but gives no measured Philippine fuel-consumption figure in its listing. A range estimate needs both. If a seller says the bike does 40 km/L, ask how they measured it and whether the riding was comparable to yours.",
+          "For a useful ownership figure, record the distance and litres across several full-to-full refills. Dividing total kilometres by total litres accounts for heavier traffic days. Leave a reserve when using that result to plan stops."
+        ]
+      },
+      {
+        "heading": "Café 150 or Café 400?",
+        "body": [
+          "The names and retro styling make them easy to group together. For a first purchase, start with how each fits you and how much of your budget remains for ownership. Sit on both, move each out of a parking slot and price a pair of tyres for each model. Those three checks tell you more about living with the bike than a side-by-side photo."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What wheels does the Café 150 use?",
+        "answer": "MSS lists spoked wheels with tube-type tires, 110/70-17 at the front and 130/70-17 at the rear. Match both size and construction when pricing replacements."
+      }
+    ],
+    "related": [
+      {
+        "href": "/motorcycles/motorstar/cafe-400",
+        "title": "MotorStar Café 400",
+        "description": "Compare the details before requesting a quote."
+      }
+    ],
+    "sources": [
+      {
+        "label": "MSS Cycle Trading Café 150",
+        "url": "https://msscycletrading.com.ph/product/cafe-150/"
+      }
+    ]
+  },
+  {
+    "slug": "motorstar-easyride-150",
+    "kicker": "Philippine buying guide",
+    "title": "MotorStar Easyride 150 Price Philippines",
+    "seoTitle": "MotorStar Easyride 150 Price Philippines",
+    "description": "MotorStar Easyride 150 prices range from ₱54,500 to ₱84,000 across four variants. Compare the CL, CL Fi, Fi and P Fi before choosing an instalment plan.",
+    "intro": "MSS Cycle Trading lists the Easyride 150CL at ₱54,500, the 150 CL Fi at ₱66,000, the 150 Fi at ₱82,000 and the 150 P Fi at ₱84,000. Ask for the complete variant name on a cash quote.",
+    "lastChecked": "2026-12-11",
+    "sections": [
+      {
+        "heading": "Start with the letters after ‘150’",
+        "body": [
+          "At the same Philippine distributor, the 150CL is listed at ₱54,500 and the 150 CL Fi at ₱66,000. The 150 Fi is ₱82,000, while the 150 P Fi is ₱84,000. The spread between the lowest and highest of these four is ₱29,500. That makes a listing headed simply ‘Easyride 150’ too vague for a price comparison.",
+          "Ask for the exact model name on the sales invoice and a photo of the unit the branch will release. Keep the quoted colour and variant in the same message as the price. That makes it easier to spot a substitution if the branch offers a different unit before release."
+        ]
+      },
+      {
+        "heading": "How a low down payment changes the comparison",
+        "body": [
+          "Suppose a dealer offers the 150 CL Fi for ₱10,000 down and ₱2,800 a month for 36 months. Those example terms add up to ₱110,800 before separately charged fees. Against the ₱66,000 catalogue reference, the difference is ₱44,800. This is a worked example. The distributor does not advertise those financing terms in the listing.",
+          "For a real offer, use the branch’s written cash price for that same unit. Ask whether registration, insurance or processing is already included in the down payment. Count each charge once. Compare the total first, then decide whether the monthly payment fits."
+        ]
+      },
+      {
+        "heading": "Buying a second-hand Easyride",
+        "body": [
+          "Take the complete variant name to the shop you expect to use for servicing. Ask for the price and lead time of a drive belt and routine service parts for that version. A quote for a different Easyride can make an older scooter look cheaper to own than it is.",
+          "If the seller advertises an upgraded unit, ask which original parts come with it and keep the cost of returning it to standard separate from your purchase budget. Compare the used asking price with the same variant’s cash quote, including the work your mechanic identifies."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How should I compare installment offers?",
+        "answer": "Use the written cash price for the exact variant. Add the down payment, every scheduled payment and any separately charged fees before comparing the total with a cash purchase."
+      }
+    ],
+    "related": [
+      {
+        "href": "/tools/motorcycle-loan-calculator",
+        "title": "Motorcycle loan calculator",
+        "description": "Compare the details before requesting a quote."
+      }
+    ],
+    "sources": [
+      {
+        "label": "MSS Cycle Trading MotorStar catalog",
+        "url": "https://msscycletrading.com.ph/product-category/motorstar/"
+      }
+    ]
+  },
+  {
+    "slug": "tvs-xl100",
+    "kicker": "Philippine buying guide",
+    "title": "TVS XL100 Price Philippines",
+    "seoTitle": "TVS XL100 Price Philippines",
+    "description": "The TVS XL100 launched at ₱31,990 for the Regular and ₱36,990 for the Premium. Compare the trims and see what to check in a current dealer quote.",
+    "intro": "Wheeltek lists a 99.7 cc XL100 with a 4 L tank and 16-inch wheels. Its Philippine product page accepts inquiries and gives no cash price. Ask a branch for the exact version and a dated quote.",
+    "lastChecked": "2026-12-11",
+    "sections": [
+      {
+        "heading": "What did the XL100 cost in the Philippines?",
+        "body": [
+          "At the December 2019 Philippine launch, the XL100 Regular was reported at ₱31,990 and the Premium at ₱36,990. That ₱5,000 difference helps explain why two old ads can show different prices for what looks like the same moped. Wheeltek’s Philippine product listing today gives specifications and an enquiry form, with no published cash amount.",
+          "For a unit advertised as brand new, ask which trim the branch has on hand, the model year and when the warranty starts. A dated quote for a specific unit is a better buying reference than carrying the 2019 launch figure forward."
+        ]
+      },
+      {
+        "heading": "What ‘automatic’ means on an XL100",
+        "body": [
+          "The Philippine launch model used a single-speed gearbox, centrifugal clutch and chain final drive. You don’t change gears by hand, but the bike still has an external drive chain. That distinction matters if you’re budgeting maintenance by comparison with a belt-drive scooter.",
+          "Wheeltek lists the same 2.50 × 16 tyre size at both ends. Its brake figures differ front to rear, however: 80 mm and 110 mm drums respectively. Give a parts counter the wheel position as well as the model when requesting brake shoes."
+        ]
+      },
+      {
+        "heading": "Will it work for a small delivery business?",
+        "body": [
+          "Weigh a typical load before you shop. Include the rider, box and mounting hardware. A 70 kg rider, an 8 kg box and 30 kg of goods already total 108 kg. The 2019 launch report cited a 130 kg payload. Confirm the rating on the exact bike and the separate limit on its rack before budgeting around that example.",
+          "Take your usual container to the viewing. Check where it sits, whether it leaves the lights visible and whether you can still put the bike on its stand in the space you use at home. For bottled goods or dense stock, weight can become the limit long before the box looks full."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What should a delivery rider check?",
+        "answer": "Ask for the load limit printed in the manual for the exact unit, then account for the rider, rack and cargo. The Philippine listing does not specify a payload figure."
+      }
+    ],
+    "related": [
+      {
+        "href": "/guides/tvs-motorcycle-philippines",
+        "title": "TVS motorcycles in the Philippines",
+        "description": "Compare the details before requesting a quote."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wheeltek XL100 Philippine listing",
+        "url": "https://wheeltek.com.ph/vehicles/xl100/"
+      },
+      {
+        "label": "Philippine launch coverage, December 2019",
+        "url": "https://www.topgear.com.ph/moto-sapiens/motorcycle-news/tvs-dazz-prime-xl100-ph-launch-a2634-20191210"
+      },
+      {
+        "label": "MotoPinas report on XL100 Regular and Premium",
+        "url": "https://www.motopinas.com/motorcycle-news/tvs-motor-launches-xl100-and-dazz-prime-starting-at-php32k.html"
+      }
+    ]
+  },
+  {
+    "slug": "tvs-dazz-110",
+    "kicker": "Philippine buying guide",
+    "title": "TVS Dazz 110 Price Philippines",
+    "seoTitle": "TVS Dazz 110 Price Philippines",
+    "description": "The TVS Dazz Prime launched at ₱59,990 in the Philippines. See which version that price covers and what to check before buying a second-hand Dazz 110.",
+    "intro": "Wheeltek lists the Dazz with a 109.6 cc engine, electric and kick starting, and a 5.1 L tank. The dealer accepts price inquiries without publishing a Philippine cash figure.",
+    "lastChecked": "2026-12-11",
+    "sections": [
+      {
+        "heading": "Dazz and Dazz Prime: which price applies?",
+        "body": [
+          "The Dazz Prime launched in the Philippines in December 2019 at ₱59,990. Coverage of that event identifies the Prime by features including a covered USB port and storage pockets. Wheeltek’s product page is headed simply ‘Dazz’ and offers a branch enquiry. It does not give a current cash price.",
+          "If a second-hand advert says ‘Prime’, ask for the model year and photos of the actual scooter. Decals are easy to replace. Match the model details in the papers and inspect the features that matter to you before using the Prime launch price as a reference."
+        ]
+      },
+      {
+        "heading": "What to look at on a daily commuter",
+        "body": [
+          "Wheeltek lists a 109.6 cc engine, electric and kick starting, a 5.1-litre fuel tank and different tubeless tyres front and rear. The Philippine launch account describes the Dazz Prime as an automatic scooter. For a rider moving up from a bicycle or manual underbone, try the seating position with your usual shoes and bag before comparing accessories.",
+          "Bring the helmet you use. Check whether it fits in the particular unit’s storage and whether the seat latches without pressure. Photos of an open compartment tell you very little about the fit of a full-face helmet with a spoiler."
+        ]
+      },
+      {
+        "heading": "How to put a fair number on a used Dazz",
+        "body": [
+          "Use a fresh branch quote as your comparison point where available. Then price the specific work the used scooter needs. Wheeltek lists an 80/90-14 front tyre and a 90/80-14 rear, so ask a tyre shop to quote the pair fitted. Ask your mechanic to separate any front disc work from rear drum work on the estimate.",
+          "For example, a ₱5,000 price difference disappears if the lower-priced unit needs ₱5,000 of immediate work. Bring both figures to the negotiation. Service receipts for the actual unit help more than a seller’s assurance that everything is newly replaced."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How can I compare a used Dazz with a dealer offer?",
+        "answer": "Request a written cash price and stock confirmation from the branch. For a used example, record the model year and price any tires or brake work it needs before comparing the two totals."
+      }
+    ],
+    "related": [
+      {
+        "href": "/guides/tvs-xl100",
+        "title": "TVS XL100 Philippine guide",
+        "description": "Compare the details before requesting a quote."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wheeltek Dazz Philippine listing",
+        "url": "https://wheeltek.com.ph/vehicles/dazz/"
+      },
+      {
+        "label": "Philippine launch coverage, December 2019",
+        "url": "https://www.topgear.com.ph/moto-sapiens/motorcycle-news/tvs-dazz-prime-xl100-ph-launch-a2634-20191210"
+      }
+    ]
+  },
+  {
+    "slug": "rusi-classic-250i",
+    "kicker": "Philippine buying guide",
+    "intro": "₱80,000 is a published Philippine price reference for the Rusi Classic 250i. It comes from a third-party model listing. For a purchase this week, ask the Rusi branch handling the unit for a written cash quote with its model year, included charges and release price. This matters particularly when an advert shortens the name to “Classic 250” and leaves out the variant.",
+    "lastChecked": "2026-12-11",
+    "sections": [
+      {
+        "heading": "What you get for the quoted price",
+        "body": [
+          "The listing describes a 250 cc manual motorcycle with a 12-litre tank, a 790 mm seat and 17-inch wheels. A seat-height figure is a starting point for fit. On a branch visit, wear your usual riding shoes, put both hands on the bars and see whether you can move the bike backwards out of a parking slot. The width of the seat and the slope of your parking space affect that manoeuvre.",
+          "Ask the branch to identify the brakes fitted to the unit. The source used for the price does not confirm ABS. If ABS is part of your buying decision, request the specification for that model year and have the branch demonstrate how the system is identified on the motorcycle. A photo showing a disc brake alone cannot settle the question."
+        ]
+      },
+      {
+        "heading": "How much will it cost on instalment?",
+        "body": [
+          "A monthly payment only becomes useful once you know the term. For illustration, ₱15,000 down and ₱3,500 per month for 24 months comes to ₱99,000 before any extra fees. Against an ₱80,000 cash quote for the same unit, that would be a ₱19,000 difference. These are sample payment terms. Ask the selling branch for its own figures.",
+          "Get registration, insurance and processing charges itemised. If the branch has already included a charge in the down payment, counting it again inflates your estimate. If two offers have different terms, write down the total amount payable for each. A longer term can produce the smaller monthly figure and the larger overall bill."
+        ]
+      },
+      {
+        "heading": "When a second-hand Classic 250i makes sense",
+        "body": [
+          "Start the comparison with the exact model year and the condition in which you could use the bike. Ask the owner to identify any changes to the tyres, wheels, suspension, exhaust or seat. If it has been customised, find out whether the original parts are included and ask a shop to price any work you would want reversed.",
+          "A ₱10,000 saving on the asking price leaves little room if the unit immediately needs tyres, battery and workshop time. Use written estimates from your own mechanic and price the tyres in the sizes actually fitted. For someone buying the bike for a daily commute, include the time it would spend waiting for parts. That gives you a fair figure to put beside a branch quote for a ready-to-ride unit."
+        ]
+      }
+    ],
+    "faqs": [],
+    "related": [],
+    "sources": [
+      {
+        "label": "Classic 250i model reference",
+        "url": "https://www.kamote.ph/motorcycle/rusi-classic-250i"
+      }
+    ],
+    "title": "Rusi Classic 250i Price Philippines",
+    "seoTitle": "Rusi Classic 250i Price Philippines",
+    "description": "The Rusi Classic 250i has a published price reference of ₱80,000. See how to compare a dealer’s cash quote with the full cost of an instalment offer."
+  },
+  {
+    "slug": "motorstar-z200",
+    "kicker": "Philippine buying guide",
+    "intro": "A Philippine listing for a “MotorStar Z200” can refer to the original Xplorer Z200 or use the name loosely for a later bike. InsideRACING dates the original model’s local introduction to 2004. A separate Philippine price reference lists an Xplorer Z200 S at ₱72,000 as of 13 November 2026. Keep that suffix and date attached to the figure. An early Z200 advertised second-hand needs its own valuation.",
+    "lastChecked": "2026-12-11",
+    "sections": [
+      {
+        "heading": "Identify the bike before comparing prices",
+        "body": [
+          "Start with the model designation on the registration papers and the year recorded there. Ask the owner whether the tank, fairings or instruments have been replaced. A repaint or a newer set of panels can make a tidy bike look more recent than it is. If the seller calls it a Z200 S, ask what identifies it as that particular version.",
+          "This matters at the parts counter as well. Denso’s Philippine application catalogue lists the Xplorer Z-200 and the Xplorer Z-250 separately, even though both entries include the same plug reference. Finding one shared service part is weak evidence that other parts will fit. For a replacement instrument cluster, body panel or cable, have the shop match the actual unit or original part number."
+        ]
+      },
+      {
+        "heading": "What is a used Z200 worth?",
+        "body": [
+          "A single asking price can’t establish a market range. Build a shortlist of the same generation in your area and record what comes with each bike: service receipts, stock parts, registration status and work due. Keep restored units separate from unfinished projects. An owner may have spent heavily on a repaint while the next buyer still has to replace tyres and repair the charging system.",
+          "Suppose two bikes are offered at ₱38,000 and ₱45,000. If an independent inspection finds ₱9,000 in immediate work on the cheaper one, its starting cost becomes ₱47,000. Those numbers are an illustration, not observed selling prices. The useful comparison is between bikes you could ride in comparable condition."
+        ]
+      },
+      {
+        "heading": "Three details worth a second look at the viewing",
+        "body": [
+          "Ask to see the motorcycle started cold and restarted after it warms up. Bring a mechanic if you have little experience with older bikes. Have them inspect the steering and wheels, charging system and signs of earlier repairs under the bodywork. Ask which faults affect immediate use and which are cosmetic.",
+          "Finally, price the part you would least like to wait for. A generic service item may be easy to buy while a damaged model-specific panel takes weeks to locate. If the Z200 will be your only ride to work, a realistic lead time belongs in the decision alongside the asking price."
+        ]
+      }
+    ],
+    "faqs": [],
+    "related": [],
+    "sources": [
+      {
+        "label": "InsideRACING’s model history",
+        "url": "https://insideracing.com.ph/motorstar-zs150-a-notch-higher-in-beauty-built-and-performance-than-before/"
+      },
+      {
+        "label": "Xplorer Z200 S price reference",
+        "url": "https://kuhana.ph/motorcycles/motorstar/xplorer-z200-s"
+      },
+      {
+        "label": "Denso Philippine application catalogue",
+        "url": "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/plug/search/ebook/ph_m/pdf/3.pdf"
+      }
+    ],
+    "title": "MotorStar Z200 Price Philippines",
+    "seoTitle": "MotorStar Z200 Price Philippines",
+    "description": "The Xplorer Z200 S has a ₱72,000 Philippine price reference. Learn how to identify the original Z200 and assess a second-hand bike’s asking price."
+  },
+  {
+    "slug": "motorstar-viber",
+    "kicker": "Philippine buying guide",
+    "intro": "The MotorStar Viber Standard has a published Philippine price reference of ₱39,000. That figure comes from a local vehicle directory. Before using it to negotiate, get a cash quote for an available unit and find out what warranty comes with its battery. On a second-hand electric scooter, the battery can matter more to the price than the odometer.",
+    "lastChecked": "2026-12-11",
+    "sections": [
+      {
+        "heading": "What the battery figures actually tell you",
+        "body": [
+          "The published specifications give 48 volts and 12 amp-hours. Multiply those figures and you get 576 watt-hours, or 0.576 kWh of nominal battery capacity. That is useful when comparing two packs. It doesn’t tell you how far this particular scooter will go on your route. Battery condition, gradients, load and repeated starts all matter. Look at the label on the installed pack, particularly if the seller says it has been replaced.",
+          "Take a rider who travels eight kilometres each way. That is 16 km between home charges, before a school pick-up or a detour. The buying question is whether the actual unit can comfortably cover that distance with some charge left. Arrange a demonstration over a known distance with the seller. Note the starting charge, distance and ending indication. A spin around the block tells you the scooter moves. It tells you very little about a full week’s commute."
+        ]
+      },
+      {
+        "heading": "How much electricity will it use?",
+        "body": [
+          "If your electricity rate were ₱12 per kWh, 0.576 kWh would be worth about ₱6.91. That is the arithmetic value of the pack’s nominal capacity at an illustrative rate. A charger draws extra energy from the wall, and most top-ups start above empty. For a figure you can budget with, measure several ordinary charges using a suitable plug-in energy meter. Multiply the measured kWh by the rate on your own bill.",
+          "For a condo or rented room, settle the charging arrangement before buying. Where will the scooter or battery spend the night? Does the building permit charging there? Can you use the supplied charger according to its instructions? A low electricity bill means little if your available socket is nowhere near your parking slot."
+        ]
+      },
+      {
+        "heading": "What to ask before paying for a second-hand Viber",
+        "body": [
+          "Ask for the pack’s installation date, receipt and remaining warranty, plus a written replacement quote that includes labour. Have the seller show the supplied charger working. If the pack has been changed, get the exact part number and have compatibility confirmed by the servicing shop.",
+          "Put those numbers beside the asking price. A hypothetical ₱25,000 scooter with a ₱10,000 replacement estimate is a ₱35,000 decision before other repairs. Compare that with a dated dealer quote and its warranty. Two Viber units with identical paint and mileage can make very different financial sense once the battery is priced in."
+        ]
+      }
+    ],
+    "faqs": [],
+    "related": [],
+    "sources": [
+      {
+        "label": "Philippine Viber Standard listing",
+        "url": "https://www.zigwheels.ph/new-motorcycles/motorstar/viber/standard"
+      },
+      {
+        "label": "Viber battery specifications",
+        "url": "https://www.zigwheels.ph/new-motorcycles/motorstar/viber/specifications?amp=1"
+      }
+    ],
+    "title": "MotorStar Viber Price Philippines",
+    "seoTitle": "MotorStar Viber Price Philippines",
+    "description": "The MotorStar Viber Standard has a ₱39,000 Philippine price reference. Check battery condition, charging costs and replacement cost before buying used."
+  },
+  {
     slug: "motorcycle-helmet-size-guide",
     kicker: "Helmet fit guide",
     title: "Motorcycle helmet size guide for Philippine riders",

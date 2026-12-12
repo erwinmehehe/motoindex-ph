@@ -77,9 +77,9 @@ for(const token of [
   'sourceUrl: "https://mc.suzuki.com.ph/motorcycles/scooter/burgman-street-125-ex/"',
   'sourceLabel: "Yamaha Motor Philippines current Sniper155 product reference"',
   'sourceUrl: "https://www.yamaha-motor.com.ph/motorcycles/personal-commuter/on-road/sniper155"',
-  'marketPriceSourceLabel: "Motortrade Philippines current Sniper155 and Sniper155R dealer listings"',
+  'marketPriceSourceUrl: "https://kuhana.ph/motorcycles/yamaha/sniper-155"',
   'sourceLabel: "Honda Philippines Winner X launch, variant, fuel-economy and specification reference"',
-  'marketPriceSourceLabel: "Motortrade Philippines current Winner X Racing dealer cross-check"'
+  'marketPriceSourceUrl: "https://kuhana.ph/motorcycles/honda/winner-x"'
 ]){
   if(!data.includes(token))errors.push(`Priority provenance upgrade missing token: ${token}`);
 }
