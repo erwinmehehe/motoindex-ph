@@ -671,9 +671,9 @@ export const motorcycles: Motorcycle[] = [
   {
     id: "kawasaki-barako-ii", make: "Kawasaki", makeSlug: "kawasaki", model: "Barako II", slug: "barako-ii", generation: "Current", category: "Business motorcycle",
     marketStatus: "current",
-    srp: 95500, engineCc: 177, powerHp: 12.7, torqueNm: 13.2, curbWeightKg: 142, seatHeightMm: 805, fuelTankL: 12.0,
+    srp: 95500, engineCc: 177, powerHp: 13.41, torqueNm: 13.73, curbWeightKg: 129, seatHeightMm: 775, fuelTankL: 12.0,
     frontTire: "3.00-17", rearTire: "3.00-17", abs: "No ABS", colors: ["Black"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Independent PH 2026 Barako II price and specification page", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/kawasaki/barako-ii", verifiedAt: "2026-08-25", freshness: "stale",
+    sourceLabel: "THM Philippines Barako II kick-start specifications", sourceUrl: "https://www.thmmotorcycles.com.ph/viewdetails.php?action=CATEGORY&id=85&pageNum=1&param=1", verifiedAt: "2026-12-12", freshness: "verified",
     marketPriceHighPhp: 99500, marketPriceSourceLabel: "Kuhana Philippine variant price list",
     marketPriceSourceUrl: "https://kuhana.ph/motorcycles/kawasaki/barako-ii",
     marketPriceCheckedAt: "2026-12-12",
@@ -711,7 +711,7 @@ export const motorcycles: Motorcycle[] = [
     marketStatus: "current",
     srp: 57900, engineCc: 125, powerHp: 8.0, torqueNm: 10.2, curbWeightKg: 114, seatHeightMm: 800, fuelTankL: 7.6, groundClearanceMm: 170,
     frontTire: "3.00-17", rearTire: "3.00-17", abs: "No ABS; drum brakes", colors: [], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Independent PH 2026 YTX 125 price and specification page", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/yamaha/ytx-125/specifications", verifiedAt: "2026-08-25", freshness: "stale",
+    sourceLabel: "Guanzon Philippine YTX125 specifications", sourceUrl: "https://www.guanzongroup.com.ph/product/ytx125/", verifiedAt: "2026-12-12", freshness: "verified",
     marketPriceSourceLabel: "Kuhana Philippine variant price list", marketPriceSourceUrl: "https://kuhana.ph/motorcycles/yamaha/ytx-125", marketPriceCheckedAt: "2026-12-12", transmission: "Manual",
     summary: "125cc work/commuter motorcycle with a 7.6 L fuel tank and 170 mm ground clearance."
   },
@@ -753,7 +753,7 @@ export const motorcycles: Motorcycle[] = [
     id: "honda-tmx-supremo", make: "Honda", makeSlug: "honda", model: "TMX Supremo", slug: "tmx-supremo", generation: "Current", category: "Business motorcycle",
     srp: 78900, engineCc: 149, powerHp: 11.08, torqueNm: 11.61, curbWeightKg: 127, seatHeightMm: 782, fuelTankL: 10.3, fuelConsumptionKmL: 44.6, groundClearanceMm: 163,
     frontTire: "80/100-18", rearTire: "90/90-18", abs: "No ABS; drum brakes", colors: ["Black", "Candy Ruby Red"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Wheeltek current Philippines TMX Supremo specification and indicative-price page", sourceUrl: "https://wheeltek.com.ph/motorcycles/tmx-supremo/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current",
+    sourceLabel: "Honda Philippines TMX Supremo specifications", sourceUrl: "https://www.hondaph.com/motorcycle/tmx-supremo", verifiedAt: "2026-12-12", freshness: "verified", marketStatus: "current",
     marketPriceSourceLabel: "Wheeltek", marketPriceSourceUrl: "https://wheeltek.com.ph/motorcycles/tmx-supremo/", marketPriceCheckedAt: "2026-12-11", transmission: "Manual",
     summary: "149cc work motorcycle with a 10.3 L fuel tank, drum brakes and an upright utility layout."
   },
@@ -855,7 +855,7 @@ export const motorcycles: Motorcycle[] = [
     id: "kawasaki-ninja-500", make: "Kawasaki", makeSlug: "kawasaki", model: "Ninja 500", slug: "ninja-500", generation: "Current", category: "Sport bike",
     srp: 353800, engineCc: 451, powerHp: 51.3, torqueNm: 42.6, curbWeightKg: 170, seatHeightMm: 785, fuelTankL: 14, groundClearanceMm: 145,
     frontTire: "110/70-17", rearTire: "150/60-17", abs: "Brake package varies; anti-lock equipment not asserted for this model-level record", colors: [], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Kawasaki Philippines current Ninja 500 model and MSRP page", sourceUrl: "https://kawasakileisurebikes.ph/motorcycles/sports/ninja-500/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current", transmission: "Manual",
+    sourceLabel: "Kawasaki Philippines Ninja 500 model and MSRP page", sourceUrl: "https://kawasakileisurebikes.ph/motorcycles/sports/ninja-500/", verifiedAt: "2026-12-12", freshness: "verified", marketStatus: "current", transmission: "Manual",
     summary: "451cc parallel-twin sport bike with a 785 mm seat, 14 L tank and published 170 kg curb weight."
   },
   {
