@@ -622,9 +622,9 @@ export const motorcycles: Motorcycle[] = [
   {
     id: "yamaha-mio-gear", alsoKnownAs: ["Yamaha Mio Gear 125", "Mio Gear 125"], make: "Yamaha", makeSlug: "yamaha", model: "Mio Gear", slug: "mio-gear", generation: "Current", category: "Commuter scooter",
     marketStatus: "current",
-    srp: 79400, engineCc: 125, powerHp: 9.3, torqueNm: 9.6, curbWeightKg: 96, seatHeightMm: 750, fuelTankL: 4.2,
+    srp: 79400, engineCc: 125, powerHp: 9.3, torqueNm: 9.6, curbWeightKg: 95, seatHeightMm: 750, fuelTankL: 4.2,
     frontTire: "80/80-14", rearTire: "100/70-14", abs: "No ABS", colors: ["Black", "Gray"], searchVolume: 17000, keywordDifficulty: 0,
-    sourceLabel: "Independent PH 2026 Mio Gear price and specification page", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/yamaha/mio-gear", verifiedAt: "2026-08-25", freshness: "verified",
+    sourceLabel: "Independent PH 2026 Mio Gear price and specification page", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/yamaha/mio-gear/standard", verifiedAt: "2026-12-12", freshness: "verified",
     marketPriceHighPhp: 82400,
     marketPriceSourceLabel: "Philippine comparison site",
     marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/yamaha/mio-gear",
@@ -671,9 +671,9 @@ export const motorcycles: Motorcycle[] = [
   {
     id: "kawasaki-barako-ii", make: "Kawasaki", makeSlug: "kawasaki", model: "Barako II", slug: "barako-ii", generation: "Current", category: "Business motorcycle",
     marketStatus: "current",
-    srp: 95500, engineCc: 177, powerHp: 12.7, torqueNm: 13.2, curbWeightKg: 142, seatHeightMm: 805, fuelTankL: 12.0,
+    srp: 95500, engineCc: 177, powerHp: 13.41, torqueNm: 13.73, curbWeightKg: 129, seatHeightMm: 775, fuelTankL: 12.0,
     frontTire: "3.00-17", rearTire: "3.00-17", abs: "No ABS", colors: ["Black"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Independent PH 2026 Barako II price and specification page", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/kawasaki/barako-ii", verifiedAt: "2026-08-25", freshness: "verified",
+    sourceLabel: "THM Philippines Barako II kick-start specifications", sourceUrl: "https://www.thmmotorcycles.com.ph/viewdetails.php?action=CATEGORY&id=85&pageNum=1&param=1", verifiedAt: "2026-12-12", freshness: "verified",
     marketPriceHighPhp: 99500, marketPriceSourceLabel: "Kuhana Philippine variant price list",
     marketPriceSourceUrl: "https://kuhana.ph/motorcycles/kawasaki/barako-ii",
     marketPriceCheckedAt: "2026-12-12",
@@ -711,7 +711,7 @@ export const motorcycles: Motorcycle[] = [
     marketStatus: "current",
     srp: 57900, engineCc: 125, powerHp: 8.0, torqueNm: 10.2, curbWeightKg: 114, seatHeightMm: 800, fuelTankL: 7.6, groundClearanceMm: 170,
     frontTire: "3.00-17", rearTire: "3.00-17", abs: "No ABS; drum brakes", colors: [], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Independent PH 2026 YTX 125 price and specification page", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/yamaha/ytx-125/specifications", verifiedAt: "2026-08-25", freshness: "verified",
+    sourceLabel: "Guanzon Philippine YTX125 specifications", sourceUrl: "https://www.guanzongroup.com.ph/product/ytx125/", verifiedAt: "2026-12-12", freshness: "verified",
     marketPriceSourceLabel: "Kuhana Philippine variant price list", marketPriceSourceUrl: "https://kuhana.ph/motorcycles/yamaha/ytx-125", marketPriceCheckedAt: "2026-12-12", transmission: "Manual",
     summary: "125cc work/commuter motorcycle with a 7.6 L fuel tank and 170 mm ground clearance."
   },
@@ -720,7 +720,7 @@ export const motorcycles: Motorcycle[] = [
     marketStatus: "current",
     srp: 173900, engineCc: 149, powerHp: 15.0, torqueNm: 13.8, curbWeightKg: 140, seatHeightMm: 817, fuelTankL: 12.0, fuelConsumptionKmL: 38.0, groundClearanceMm: 181,
     frontTire: "100/80-17", rearTire: "130/70-17", abs: "Single-channel ABS", colors: [], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Independent PH 2026 CB150X price and specification page", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/cb150x/specifications", verifiedAt: "2026-08-25", freshness: "verified",
+    sourceLabel: "Independent PH 2026 CB150X price and specification page", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/cb150x/specifications", verifiedAt: "2026-08-25", freshness: "stale",
     marketPriceSourceLabel: "Philippine comparison site", marketPriceSourceUrl: "https://www.zigwheels.ph/new-motorcycles/honda/cb150x", marketPriceCheckedAt: "2026-12-11", transmission: "Manual",
     summary: "149cc road-biased adventure motorcycle with a 12 L tank, upright riding position and 17-inch wheels."
   },
@@ -729,7 +729,7 @@ export const motorcycles: Motorcycle[] = [
     marketStatus: "current",
     srp: 182000, engineCc: 155, powerHp: 19.0, torqueNm: 14.7, curbWeightKg: 134, seatHeightMm: 808, fuelTankL: 10.0, groundClearanceMm: 170,
     frontTire: "110/70-17", rearTire: "140/70-17", abs: "No ABS", colors: ["Garage Metal", "Phantom Blue"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Independent PH 2026 XSR155 price and specification page", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/yamaha/xsr155/standard", verifiedAt: "2026-08-25", freshness: "verified",
+    sourceLabel: "Independent PH 2026 XSR155 price and specification page", sourceUrl: "https://www.zigwheels.ph/new-motorcycles/yamaha/xsr155/standard", verifiedAt: "2026-08-25", freshness: "stale",
     marketPriceSourceLabel: "Kuhana Philippine variant price list", marketPriceSourceUrl: "https://kuhana.ph/motorcycles/yamaha/xsr-155", marketPriceCheckedAt: "2026-12-12", transmission: "Manual",
     summary: "155cc roadster with a six-speed manual transmission, 19 hp and a 10 L fuel tank."
   },
@@ -737,7 +737,7 @@ export const motorcycles: Motorcycle[] = [
     id: "honda-giorno-plus", alsoKnownAs: ["Honda Giorno", "Giorno Honda", "Honda Giorno Plus", "Giorno+"], make: "Honda", makeSlug: "honda", model: "Giorno+", slug: "giorno-plus", generation: "Current", category: "Lifestyle scooter",
     srp: 106000, engineCc: 125, powerHp: 11.38, torqueNm: 11.6, curbWeightKg: 116, seatHeightMm: 780, fuelTankL: 5.4, fuelConsumptionKmL: 47, groundClearanceMm: 155,
     frontTire: "100/90-12", rearTire: "100/90-12", abs: "No ABS; combined braking system", colors: ["White", "Beige", "Orange", "Black"], searchVolume: 33000, keywordDifficulty: 0,
-    sourceLabel: "Wheeltek current Philippines Giorno+ specification and indicative-price page", sourceUrl: "https://wheeltek.com.ph/motorcycles/giorno/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current",
+    sourceLabel: "Wheeltek current Philippines Giorno+ specification and indicative-price page", sourceUrl: "https://wheeltek.com.ph/motorcycles/giorno/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current",
     marketPriceSourceLabel: "Kuhana Philippine variant price list", marketPriceSourceUrl: "https://kuhana.ph/motorcycles/honda/giorno", marketPriceCheckedAt: "2026-12-12", transmission: "Automatic",
     summary: "125cc automatic scooter with a 780 mm seat and 12-inch wheels."
   },
@@ -745,7 +745,7 @@ export const motorcycles: Motorcycle[] = [
     id: "honda-xrm125", make: "Honda", makeSlug: "honda", model: "XRM125", slug: "xrm125", generation: "Current model family", category: "Dual-purpose underbone",
     srp: 72500, engineCc: 125, powerHp: 9.55, torqueNm: 9.55, curbWeightKg: 102, seatHeightMm: 775, fuelTankL: 3.9, groundClearanceMm: 145,
     frontTire: "2.50-17", rearTire: "2.50-17", abs: "No ABS; brake and wheel equipment differs by XRM125 configuration", colors: [], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Wheeltek current Philippines XRM125 model-family listings; DS chassis used as the model-level baseline", sourceUrl: "https://wheeltek.com.ph/products/regular-bikes/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current",
+    sourceLabel: "Wheeltek current Philippines XRM125 model-family listings; DS chassis used as the model-level baseline", sourceUrl: "https://wheeltek.com.ph/products/regular-bikes/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current",
     priceContext: "Kuhana Philippine variant price list lists ₱72,500 to ₱77,500. Confirm the exact variant, availability and cash price with the branch.", marketPriceHighPhp: 77500, marketPriceSourceLabel: "Kuhana Philippine variant price list", marketPriceSourceUrl: "https://kuhana.ph/motorcycles/honda/xrm-125", marketPriceCheckedAt: "2026-12-12", transmission: "Manual",
     summary: "125cc dual-purpose underbone; the DS chassis is used as the model reference while current configuration prices are shown separately."
   },
@@ -753,7 +753,7 @@ export const motorcycles: Motorcycle[] = [
     id: "honda-tmx-supremo", make: "Honda", makeSlug: "honda", model: "TMX Supremo", slug: "tmx-supremo", generation: "Current", category: "Business motorcycle",
     srp: 78900, engineCc: 149, powerHp: 11.08, torqueNm: 11.61, curbWeightKg: 127, seatHeightMm: 782, fuelTankL: 10.3, fuelConsumptionKmL: 44.6, groundClearanceMm: 163,
     frontTire: "80/100-18", rearTire: "90/90-18", abs: "No ABS; drum brakes", colors: ["Black", "Candy Ruby Red"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Wheeltek current Philippines TMX Supremo specification and indicative-price page", sourceUrl: "https://wheeltek.com.ph/motorcycles/tmx-supremo/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current",
+    sourceLabel: "Honda Philippines TMX Supremo specifications", sourceUrl: "https://www.hondaph.com/motorcycle/tmx-supremo", verifiedAt: "2026-12-12", freshness: "verified", marketStatus: "current",
     marketPriceSourceLabel: "Wheeltek", marketPriceSourceUrl: "https://wheeltek.com.ph/motorcycles/tmx-supremo/", marketPriceCheckedAt: "2026-12-11", transmission: "Manual",
     summary: "149cc work motorcycle with a 10.3 L fuel tank, drum brakes and an upright utility layout."
   },
@@ -761,7 +761,7 @@ export const motorcycles: Motorcycle[] = [
     id: "yamaha-pg-1", alsoKnownAs: ["Yamaha PG1", "PG1", "PG 1"], make: "Yamaha", makeSlug: "yamaha", model: "PG-1", slug: "pg-1", generation: "Current", category: "Scrambler / utility motorcycle",
     srp: 96400, engineCc: 114, powerHp: 8.85, torqueNm: 9.5, curbWeightKg: 107, seatHeightMm: 795, fuelTankL: 5.1, groundClearanceMm: 190,
     frontTire: "90/100-16", rearTire: "90/100-16", abs: "No ABS; front disc and rear drum", colors: [], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Wheeltek current Philippines PG-1 specification and indicative-price page", sourceUrl: "https://wheeltek.com.ph/vehicles/pg-1/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current",
+    sourceLabel: "Wheeltek current Philippines PG-1 specification and indicative-price page", sourceUrl: "https://wheeltek.com.ph/vehicles/pg-1/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current",
     marketPriceSourceLabel: "Wheeltek", marketPriceSourceUrl: "https://wheeltek.com.ph/vehicles/pg-1/", marketPriceCheckedAt: "2026-12-11", transmission: "Manual",
     summary: "114cc motorcycle with 16-inch block-pattern tires, 190 mm ground clearance and a four-speed centrifugal-clutch drivetrain."
   },
@@ -769,7 +769,7 @@ export const motorcycles: Motorcycle[] = [
     id: "yamaha-wr155r", make: "Yamaha", makeSlug: "yamaha", model: "WR155R", slug: "wr155r", generation: "Current", category: "Dual-sport",
     srp: 180900, engineCc: 155, powerHp: 16.49, torqueNm: 14.3, curbWeightKg: 134, seatHeightMm: 880, fuelTankL: 8.1, groundClearanceMm: 245,
     frontTire: "2.75-21", rearTire: "4.10-18", abs: "No ABS; front and rear disc brakes", colors: ["Racing Blue"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Wheeltek current Philippines WR155R specification and indicative-price page", sourceUrl: "https://wheeltek.com.ph/motorcycles/wr-155r/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current",
+    sourceLabel: "Wheeltek current Philippines WR155R specification and indicative-price page", sourceUrl: "https://wheeltek.com.ph/motorcycles/wr-155r/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current",
     marketPriceSourceLabel: "Kuhana Philippine variant price list", marketPriceSourceUrl: "https://kuhana.ph/motorcycles/yamaha/wr-155r", marketPriceCheckedAt: "2026-12-12", transmission: "Manual",
     summary: "155cc dual-sport with 21/18-inch wheels, 245 mm ground clearance and an 880 mm seat."
   },
@@ -777,7 +777,7 @@ export const motorcycles: Motorcycle[] = [
     id: "yamaha-xmax", alsoKnownAs: ["Yamaha XMAX 300", "XMAX 300"], make: "Yamaha", makeSlug: "yamaha", model: "XMAX", slug: "xmax", generation: "Current", category: "Maxi scooter",
     srp: 311000, engineCc: 292, powerHp: 27.62, torqueNm: 29, curbWeightKg: 181, seatHeightMm: 795, fuelTankL: 13, groundClearanceMm: 135,
     frontTire: "120/70-15", rearTire: "140/70-14", abs: "Dual-channel ABS", colors: ["Powered Gray", "Dark Petrol"], searchVolume: 18000, keywordDifficulty: 0,
-    sourceLabel: "Wheeltek current Philippines XMAX specification and indicative-price page", sourceUrl: "https://wheeltek.com.ph/motorcycles/xmax/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current",
+    sourceLabel: "Wheeltek current Philippines XMAX specification and indicative-price page", sourceUrl: "https://wheeltek.com.ph/motorcycles/xmax/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current",
     marketPriceSourceLabel: "Kuhana Philippine variant price list", marketPriceSourceUrl: "https://kuhana.ph/motorcycles/yamaha/xmax", marketPriceCheckedAt: "2026-12-12", transmission: "Automatic",
     summary: "292cc maxi-scooter with a 13 L fuel tank, ABS and 15/14-inch wheels."
   },
@@ -785,84 +785,84 @@ export const motorcycles: Motorcycle[] = [
     id: "suzuki-raider-j-crossover", make: "Suzuki", makeSlug: "suzuki", model: "Raider J Crossover", slug: "raider-j-crossover", generation: "Current", category: "Dual-purpose underbone",
     srp: 71900, engineCc: 113, powerHp: 9.12, torqueNm: 9, curbWeightKg: 96, seatHeightMm: 765, fuelTankL: 3.7, fuelConsumptionKmL: 52.6, groundClearanceMm: 145,
     frontTire: "70/90-17", rearTire: "80/90-17", abs: "No ABS; front disc and rear drum", colors: ["Champion Yellow", "Flame Red", "Solid Black"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Suzuki Motorcycles Philippines current Raider J Crossover product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/underbone/raider-j-crossover/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current", transmission: "Manual",
+    sourceLabel: "Suzuki Motorcycles Philippines current Raider J Crossover product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/underbone/raider-j-crossover/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current", transmission: "Manual",
     summary: "113cc dual-purpose underbone with semi-block tires, 145 mm ground clearance and a published 52.6 km/L test figure."
   },
   {
     id: "suzuki-raider-pro", make: "Suzuki", makeSlug: "suzuki", model: "Raider PRO", slug: "raider-pro", generation: "Current", category: "Performance underbone",
     srp: 146400, engineCc: 147, powerHp: 18.10, torqueNm: 13.8, curbWeightKg: 115, seatHeightMm: 765, fuelTankL: 4, fuelConsumptionKmL: 43.4, groundClearanceMm: 150,
     frontTire: "70/90-17", rearTire: "80/90-17", abs: "Single-channel front ABS", colors: ["Tech Yellow", "Candy Matte Bordeaux Red"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Suzuki Motorcycles Philippines current Raider PRO product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/underbone/raider-pro/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current", transmission: "Manual",
+    sourceLabel: "Suzuki Motorcycles Philippines current Raider PRO product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/underbone/raider-pro/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current", transmission: "Manual",
     summary: "147cc six-speed underbone with front ABS and a manufacturer-published 43.4 km/L test figure."
   },
   {
     id: "suzuki-gixxer-250", make: "Suzuki", makeSlug: "suzuki", model: "Gixxer 250", slug: "gixxer-250", generation: "Current", category: "Naked street bike",
     srp: 182900, engineCc: 249, powerHp: 26.13, torqueNm: 22.6, curbWeightKg: 156, seatHeightMm: 800, fuelTankL: 12, fuelConsumptionKmL: 37, groundClearanceMm: 165,
     frontTire: "110/70-17", rearTire: "150/60R17", abs: "Dual-channel ABS", colors: ["Metallic Triton Blue", "Matte Black"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Suzuki Motorcycles Philippines current Gixxer 250 product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/backbone/gixxer-250/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current", transmission: "Manual",
+    sourceLabel: "Suzuki Motorcycles Philippines current Gixxer 250 product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/backbone/gixxer-250/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current", transmission: "Manual",
     summary: "249cc naked street bike with dual-channel ABS, 17-inch road tires and a 12 L fuel tank."
   },
   {
     id: "suzuki-v-strom-250-sx", make: "Suzuki", makeSlug: "suzuki", model: "V-Strom 250 SX", slug: "v-strom-250-sx", generation: "Current", category: "Adventure touring",
     srp: 229900, engineCc: 249, powerHp: 26.15, torqueNm: 22.2, curbWeightKg: 167, seatHeightMm: 835, fuelTankL: 12, fuelConsumptionKmL: 35, groundClearanceMm: 205,
     frontTire: "100/90-19", rearTire: "140/70-17", abs: "Dual-channel ABS", colors: ["Champion Yellow", "Pearl Fresh Blue"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Suzuki Motorcycles Philippines current V-Strom 250 SX product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/backbone/v-strom-250-sx/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current", transmission: "Manual",
+    sourceLabel: "Suzuki Motorcycles Philippines current V-Strom 250 SX product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/backbone/v-strom-250-sx/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current", transmission: "Manual",
     summary: "249cc adventure-style motorcycle with a 19-inch front wheel, 205 mm ground clearance and dual-channel ABS."
   },
   {
     id: "suzuki-v-strom-160", make: "Suzuki", makeSlug: "suzuki", model: "V-Strom 160", slug: "v-strom-160", generation: "Current", category: "Adventure touring",
     srp: 146000, engineCc: 162, powerHp: 14.75, torqueNm: 14, curbWeightKg: 148, seatHeightMm: 795, fuelTankL: 13, fuelConsumptionKmL: 50, groundClearanceMm: 160,
     frontTire: "100/80-17", rearTire: "130/70-17", abs: "Dual-channel ABS", colors: ["Solid Cool Yellow", "Pearl Black"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Suzuki Motorcycles Philippines current V-Strom 160 product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/backbone/v-strom-160/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current", transmission: "Manual",
+    sourceLabel: "Suzuki Motorcycles Philippines current V-Strom 160 product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/backbone/v-strom-160/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current", transmission: "Manual",
     summary: "162cc adventure-style road motorcycle with a 13 L tank, dual-channel ABS and a published 50 km/L test figure."
   },
   {
     id: "suzuki-dr160", make: "Suzuki", makeSlug: "suzuki", model: "DR160", slug: "dr160", generation: "Current", category: "Dual-sport",
     srp: 129000, engineCc: 162, powerHp: 14.08, torqueNm: 14.5, curbWeightKg: 138, seatHeightMm: 845, fuelTankL: 12.2, fuelConsumptionKmL: 48.8, groundClearanceMm: 244,
     frontTire: "90/90-19", rearTire: "110/90-17", abs: "Single-channel front ABS", colors: ["Solid Pure Black", "Solid White"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Suzuki Motorcycles Philippines current DR160 product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/backbone/dr160/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current", transmission: "Manual",
+    sourceLabel: "Suzuki Motorcycles Philippines current DR160 product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/backbone/dr160/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current", transmission: "Manual",
     summary: "162cc dual-sport with 244 mm ground clearance, a 12.2 L fuel tank and front-wheel ABS."
   },
   {
     id: "suzuki-access", make: "Suzuki", makeSlug: "suzuki", model: "Access", slug: "access", generation: "Current", category: "Commuter scooter",
     srp: 85900, engineCc: 124, powerHp: 8.31, torqueNm: 10.2, curbWeightKg: 106, seatHeightMm: 770, fuelTankL: 5.3, fuelConsumptionKmL: 57.3, groundClearanceMm: 160,
     frontTire: "90/90-12", rearTire: "90/90-10", abs: "No ABS; combined braking system", colors: ["Solid Ice Green", "Pearl Grace White", "Metallic Matte Black"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Suzuki Motorcycles Philippines current Access product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/scooter/access/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current", transmission: "Automatic",
+    sourceLabel: "Suzuki Motorcycles Philippines current Access product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/scooter/access/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current", transmission: "Automatic",
     summary: "124cc commuter scooter with a 770 mm seat and a manufacturer-published 57.3 km/L test figure."
   },
   {
     id: "suzuki-skydrive-sport", make: "Suzuki", makeSlug: "suzuki", model: "Skydrive Sport", slug: "skydrive-sport", generation: "Current", category: "Commuter scooter",
     srp: 73900, engineCc: 113, powerHp: 8.98, torqueNm: 8.5, curbWeightKg: 93, seatHeightMm: 740, fuelTankL: 3.6, groundClearanceMm: 150,
     frontTire: "80/90-14", rearTire: "90/90-14", abs: "No ABS; conventional braking", colors: ["Titan Black", "Metallic Matte Stellar Blue", "Candy Jackal Green"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Suzuki Motorcycles Philippines current Skydrive Sport product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/scooter/skydrive-sport/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current", transmission: "Automatic",
+    sourceLabel: "Suzuki Motorcycles Philippines current Skydrive Sport product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/scooter/skydrive-sport/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current", transmission: "Automatic",
     summary: "113cc automatic scooter with a 740 mm seat, 14-inch wheels and 93 kg curb weight."
   },
   {
     id: "suzuki-burgman-street", make: "Suzuki", makeSlug: "suzuki", model: "Burgman Street", slug: "burgman-street", generation: "Current", category: "Maxi-style scooter",
     srp: 84400, engineCc: 124, powerHp: 8.58, torqueNm: 10.2, curbWeightKg: 110, seatHeightMm: 780, fuelTankL: 5.5, fuelConsumptionKmL: 54.9, groundClearanceMm: 160,
     frontTire: "90/90-12", rearTire: "90/90-10", abs: "No ABS; combined braking system", colors: ["Candy Summer Red", "New Titan Black", "Pearl Mirage White", "Metallic Matte Titanium Silver"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Suzuki Motorcycles Philippines current Burgman Street product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/scooter/burgman-street/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current", transmission: "Automatic",
+    sourceLabel: "Suzuki Motorcycles Philippines current Burgman Street product page", sourceUrl: "https://mc.suzuki.com.ph/motorcycles/scooter/burgman-street/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current", transmission: "Automatic",
     summary: "124cc maxi-style commuter scooter with a 5.5 L tank and a manufacturer-published 54.9 km/L test figure."
   },
   {
     id: "kawasaki-klx230", make: "Kawasaki", makeSlug: "kawasaki", model: "KLX 230", slug: "klx230", generation: "Current", category: "Dual-sport",
     srp: 196000, engineCc: 233, powerHp: 19.74, torqueNm: 19.5, curbWeightKg: 132, seatHeightMm: 884, fuelTankL: 7.5, groundClearanceMm: 264,
     frontTire: "80/100-21", rearTire: "100/100-18", abs: "No ABS asserted on the Kawasaki Philippines model-level page", colors: ["Lime Green"], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Kawasaki Philippines current KLX 230 model/price with current Philippines chassis cross-check", sourceUrl: "https://kawasakileisurebikes.ph/motorcycles/dual-purpose/klx-230/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current", transmission: "Manual",
+    sourceLabel: "Kawasaki Philippines current KLX 230 model/price with current Philippines chassis cross-check", sourceUrl: "https://kawasakileisurebikes.ph/motorcycles/dual-purpose/klx-230/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current", transmission: "Manual",
     summary: "233cc dual-sport with a six-speed transmission, 21/18-inch wheels and a published 132 kg curb weight."
   },
   {
     id: "kawasaki-ninja-500", make: "Kawasaki", makeSlug: "kawasaki", model: "Ninja 500", slug: "ninja-500", generation: "Current", category: "Sport bike",
     srp: 353800, engineCc: 451, powerHp: 51.3, torqueNm: 42.6, curbWeightKg: 170, seatHeightMm: 785, fuelTankL: 14, groundClearanceMm: 145,
     frontTire: "110/70-17", rearTire: "150/60-17", abs: "Brake package varies; anti-lock equipment not asserted for this model-level record", colors: [], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Kawasaki Philippines current Ninja 500 model and MSRP page", sourceUrl: "https://kawasakileisurebikes.ph/motorcycles/sports/ninja-500/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current", transmission: "Manual",
+    sourceLabel: "Kawasaki Philippines Ninja 500 model and MSRP page", sourceUrl: "https://kawasakileisurebikes.ph/motorcycles/sports/ninja-500/", verifiedAt: "2026-12-12", freshness: "verified", marketStatus: "current", transmission: "Manual",
     summary: "451cc parallel-twin sport bike with a 785 mm seat, 14 L tank and published 170 kg curb weight."
   },
   {
     id: "kawasaki-z500", make: "Kawasaki", makeSlug: "kawasaki", model: "Z500", slug: "z500", generation: "Current", category: "Naked street bike",
     srp: 329800, engineCc: 451, powerHp: 51.3, torqueNm: 42.6, curbWeightKg: 166, seatHeightMm: 785, fuelTankL: 14, groundClearanceMm: 145,
     frontTire: "110/70-17", rearTire: "150/60-17", abs: "ABS", colors: [], searchVolume: 0, keywordDifficulty: 0,
-    sourceLabel: "Kawasaki Philippines current Z500 model and MSRP page", sourceUrl: "https://www.kawasakileisurebikes.ph/motorcycles/sports/z500/", verifiedAt: "2026-08-25", freshness: "verified", marketStatus: "current", transmission: "Manual",
+    sourceLabel: "Kawasaki Philippines current Z500 model and MSRP page", sourceUrl: "https://www.kawasakileisurebikes.ph/motorcycles/sports/z500/", verifiedAt: "2026-08-25", freshness: "stale", marketStatus: "current", transmission: "Manual",
     summary: "451cc parallel-twin naked bike with a 785 mm seat, 14 L tank, ABS and published 166 kg curb weight."
   },
   {
