@@ -37,7 +37,7 @@ const answers: Record<string, HighIntentModelAnswer> = {
   },
   "rusi-classic-250i": {
     question: "How much is the Rusi Classic 250i in the Philippines?",
-    answer: "The Philippine reference price in our catalog is ₱80,000 for the Classic 250i. It comes from a third-party listing. If a seller advertises a Classic 250, ask for the model year and exact variant before comparing prices. For financing, compare the down payment plus all monthly payments and fees with the branch cash quote. Check the braking hardware on the unit because the price source does not confirm ABS.",
+    answer: "The Philippine reference price shown for the Classic 250i comes from a third-party listing. If a seller advertises a Classic 250, ask for the model year and exact variant before comparing prices. For financing, compare the down payment plus all monthly payments and fees with the branch cash quote. Check the braking hardware on the unit because the price source does not confirm ABS.",
     compareHref: "/motorcycles/motorstar/cafe-400",
     compareLabel: "Compare with MotorStar Cafe 400",
   },

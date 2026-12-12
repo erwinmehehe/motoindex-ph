@@ -248,12 +248,12 @@ for (const token of [
 for (const token of ['"honda-click-125i": {','seoTitle: "Honda Click 125i Price Philippines 2026 | Colors & Street"']) if (!growth.includes(token)) errors.push(`priorityModelGrowth: Click125 authority wave lost token ${token}`);
 if (buyerBrief.includes('"honda-click-125i": {')) errors.push("PriorityModelBrief: Click125 must not duplicate authority/commercial buyer guidance");
 for (const token of ['modelId:"honda-click-125i"','comparisonIds:["yamaha-fazzio","yamaha-mio-gear","honda-click-160"]']) if (!authority.includes(token)) errors.push(`modelAuthority: Click125 authority wave lost token ${token}`);
-for (const token of ['id: "honda-click-125i"','srp: 83000','marketPriceHighPhp: 90000','seatHeightMm: 769','fuelTankL: 5.5','fuelConsumptionKmL: 50.3','marketPriceCheckedAt: "2026-09-22"']) if (!data.includes(token)) errors.push(`Honda Click125 verification: missing token ${token}`);
+for (const token of ['id: "honda-click-125i"','srp: 83000','marketPriceHighPhp: 90000','seatHeightMm: 769','fuelTankL: 5.5','fuelConsumptionKmL: 50.3','marketPriceCheckedAt: "2026-12-11"']) if (!data.includes(token)) errors.push(`Honda Click125 verification: missing token ${token}`);
 
 for (const token of ['"yamaha-fazzio": {','seoTitle: "Yamaha Fazzio Price Philippines 2026 | Specs & Monthly"']) if (!growth.includes(token)) errors.push(`priorityModelGrowth: Fazzio authority wave lost token ${token}`);
 if (buyerBrief.includes('"yamaha-fazzio": {')) errors.push("PriorityModelBrief: Fazzio must not duplicate authority/commercial buyer guidance");
 for (const token of ['modelId:"yamaha-fazzio"','comparisonIds:["honda-click-125i","yamaha-mio-gear","suzuki-burgman-street-ex"]']) if (!authority.includes(token)) errors.push(`modelAuthority: Fazzio authority wave lost token ${token}`);
-for (const token of ['id: "yamaha-fazzio"','srp: 93900','curbWeightKg: 95','seatHeightMm: 750','fuelTankL: 5.1','frontTire: "110/70-12"','marketPriceCheckedAt: "2026-09-22"']) if (!data.includes(token)) errors.push(`Yamaha Fazzio verification: missing token ${token}`);
+for (const token of ['id: "yamaha-fazzio"','srp: 93900','curbWeightKg: 95','seatHeightMm: 750','fuelTankL: 5.1','frontTire: "110/70-12"','marketPriceCheckedAt: "2026-12-11"']) if (!data.includes(token)) errors.push(`Yamaha Fazzio verification: missing token ${token}`);
 
 for (const token of [
   '"honda-pcx-160": {',
@@ -265,7 +265,7 @@ if (buyerBrief.includes('"honda-pcx-160": {')) errors.push("PriorityModelBrief: 
 for (const token of ['modelId:"honda-pcx-160"','comparisonIds:["yamaha-nmax-v3","honda-adv-160","yamaha-aerox-v3"]']) {
   if (!authority.includes(token)) errors.push(`modelAuthority: PCX160 authority wave lost token ${token}`);
 }
-for (const token of ['id: "honda-pcx-160"','srp: 133500','marketPriceHighPhp: 155000','seatHeightMm: 764','fuelTankL: 8.1','fuelConsumptionKmL: 46.0','marketPriceCheckedAt: "2026-09-22"']) {
+for (const token of ['id: "honda-pcx-160"','srp: 133500','marketPriceHighPhp: 155000','seatHeightMm: 764','fuelTankL: 8.1','fuelConsumptionKmL: 46.0','marketPriceCheckedAt: "2026-12-11"']) {
   if (!data.includes(token)) errors.push(`Honda PCX160 verification: missing token ${token}`);
 }
 
@@ -296,7 +296,7 @@ for (const token of [
   'fuelTankL: 5.5',
   'fuelConsumptionKmL: 46.7',
   'abs: "Combined Braking System (CBS)"',
-  'marketPriceCheckedAt: "2026-09-22"'
+  'marketPriceCheckedAt: "2026-12-11"'
 ]) {
   if (!data.includes(token)) errors.push(`Honda Click160 verification: missing token ${token}`);
 }
@@ -328,7 +328,7 @@ for (const token of [
   'groundClearanceMm: 165',
   'sourceUrl: "https://www.hondaph.com/motorcycle/news/experience-the-suv-pride-with-the-adv160"',
   'marketPriceSourceUrl: "https://trafficnetworkph.com/ride-the-suv-pride-the-new-honda-adv160/"',
-  'marketPriceCheckedAt: "2026-09-22"'
+  'marketPriceCheckedAt: "2026-12-11"'
 ]) {
   if (!data.includes(token)) errors.push(`Honda ADV160 verification: missing token ${token}`);
 }
@@ -353,13 +353,13 @@ for (const token of [
 
 for (const token of [
   'id: "yamaha-nmax-v3"',
-  'srp: 155900',
+  'srp: 158400',
   'marketPriceHighPhp: 178400',
   'seatHeightMm: 770',
   'fuelTankL: 7.1',
   'sourceUrl: "https://www.yamaha-motor.com.ph/yecvt"',
-  'marketPriceSourceUrl: "https://motortrade.com.ph/motorcycles/yamaha-nmax-techmax/"',
-  'marketPriceCheckedAt: "2026-09-22"'
+  'marketPriceSourceUrl: "https://kuhana.ph/motorcycles/yamaha/nmax"',
+  'marketPriceCheckedAt: "2026-12-12"'
 ]) {
   if (!data.includes(token)) errors.push(`Yamaha NMAX V3 verification: missing token ${token}`);
 }
@@ -384,14 +384,14 @@ for (const token of [
 
 for (const token of [
   'id: "yamaha-aerox-v3"',
-  'srp: 125900',
-  'marketPriceHighPhp: 163900',
+  'srp: 133900',
+  'marketPriceHighPhp: 164400',
   'seatHeightMm: 790',
   'frontTire: "110/80-14"',
   'rearTire: "140/70-14"',
   'sourceUrl: "https://www.yamaha-motor.com.ph/yecvt"',
-  'marketPriceSourceUrl: "https://motortrade.com.ph/motorcycles/yamaha-aerox-sp/"',
-  'marketPriceCheckedAt: "2026-09-22"'
+  'marketPriceSourceUrl: "https://kuhana.ph/motorcycles/yamaha/aerox"',
+  'marketPriceCheckedAt: "2026-12-12"'
 ]) {
   if (!data.includes(token)) errors.push(`Yamaha Aerox V3 verification: missing token ${token}`);
 }
@@ -471,7 +471,7 @@ for (const token of [
   'marketPriceSourceUrl: "https://www.hondaph.com/big-bike/news/honda-philippines-launches-three-new-models-elevates-innovation-at-makina-moto-expo-2026"',
   'id: "honda-adv-350"',
   'srp: 310000',
-  'marketPriceSourceUrl: "https://www.hondaph.com/motorcycle/promotions/beyond-expectations-adv350-promo"',
+  'marketPriceSourceUrl: "https://kuhana.ph/motorcycles/honda/adv-350"',
   'id: "kawasaki-ninja-400"',
   'marketStatus: "previous"',
   'successorId: "kawasaki-ninja-500"',
@@ -479,17 +479,16 @@ for (const token of [
   'srp: 84900',
   'sourceUrl: "https://www.yamaha-motor.com.ph/motorcycles/personal-commuter/mio-series/mio-gravis"',
   'id: "yamaha-mio-i-125"',
-  'marketPriceSourceUrl: "https://motortrade.com.ph/motorcycles/yamaha-mio-i-125/"',
+  'marketPriceSourceUrl: "https://kuhana.ph/motorcycles/yamaha/mio-i-125"',
   'id: "yamaha-tmax"',
   'model: "TMAX Tech Max"',
   'srp: 859000',
   'sourceUrl: "https://www.yamaha-motor.com.ph/motorcycles/sport-machines/sport-scooter/tmax"',
   'id: "yamaha-yzf-r1m"',
-  'srp: 1689000',
-  'marketPriceHighPhp: 1799000',
+  'srp: 1799000',
   'engineCc: 998',
   'sourceUrl: "https://www.yamaha-motor.com.ph/motorcycles/sport-machines/supersport/yzf-r1m"',
-  'marketPriceSourceUrl: "https://motortrade.com.ph/motorcycles/yamaha-yzf-r1/"',
+  'marketPriceSourceUrl: "https://kuhana.ph/motorcycles/yamaha/yzf-r1m"',
   'id: "honda-crf300-rally"',
   'srp: 309900',
   'engineCc: 286',
@@ -865,7 +864,7 @@ if (!route.includes('slug === "crf250-rally"') || !route.includes('permanentRedi
   errors.push("CRF250 Rally legacy route must permanently consolidate into the CRF300 Rally canonical");
 }
 
-for (const token of ['id: "yamaha-yzf-r1m"','verifiedAt: "2026-09-22"','marketPriceCheckedAt: "2026-09-22"','sourceUrl: "https://www.yamaha-motor.com.ph/motorcycles/sport-machines/supersport/yzf-r1m"','marketPriceSourceUrl: "https://motortrade.com.ph/motorcycles/yamaha-yzf-r1/"']) {
+for (const token of ['id: "yamaha-yzf-r1m"','verifiedAt: "2026-09-22"','marketPriceCheckedAt: "2026-12-11"','sourceUrl: "https://www.yamaha-motor.com.ph/motorcycles/sport-machines/supersport/yzf-r1m"','marketPriceSourceUrl: "https://kuhana.ph/motorcycles/yamaha/yzf-r1m"']) {
   if (!data.includes(token)) errors.push(`YZF-R1M authority: missing data token ${token}`);
 }
 if (!authority.includes('modelId:"yamaha-yzf-r1m"')) errors.push("YZF-R1M authority: decision profile missing");

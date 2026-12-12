@@ -61,6 +61,13 @@ export const recommendationLeadQuestions: Record<string, string> = {
 };
 
 export const editorialLeadQuestions: Record<string, string> = {
+  "motorstar-cafe-150": "How much does the MotorStar Café 150 cost in the Philippines?",
+  "motorstar-easyride-150": "How much does the MotorStar Easyride 150 cost in the Philippines?",
+  "tvs-xl100": "How much does the TVS XL100 cost in the Philippines?",
+  "tvs-dazz-110": "How much does the TVS Dazz 110 cost in the Philippines?",
+  "rusi-classic-250i": "How much does the Rusi Classic 250i cost in the Philippines?",
+  "motorstar-z200": "How much does the MotorStar Z200 cost in the Philippines?",
+  "motorstar-viber": "How much does the MotorStar Viber cost in the Philippines?",
   "semi-automatic-motorcycles-philippines": "What semi-automatic motorcycles can riders verify in the Philippines?",
   "motorcycle-brands-philippines": "Which 10 Philippine motorcycle brands can buyers compare?",
   "motorcycle-loan-philippines": "How do Philippine motorcycle loans, rates and down payments work?",

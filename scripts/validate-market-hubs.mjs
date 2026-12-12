@@ -176,12 +176,12 @@ for (const token of [
 }
 requireRegex(
   tier23Models,
-  /id: "kawasaki-ninja-zx-4rr"[\s\S]{0,800}?srp: 499000[\s\S]{0,1400}?sourceUrl: "https:\/\/kawasakileisurebikes\.ph\/motorcycles\/supersports\/ninja-zx-4rr\//,
+  /id: "kawasaki-ninja-zx-4rr"[\s\S]{0,800}?srp: 505000[\s\S]{0,1400}?sourceUrl: "https:\/\/kawasakileisurebikes\.ph\/motorcycles\/supersports\/ninja-zx-4rr\//,
   "Kawasaki ZX-4RR must use the current Kawasaki Philippines MSRP/source."
 );
 requireRegex(
   tier23Models,
-  /id: "kawasaki-ninja-h2"[\s\S]{0,500}?model: "Ninja H2 Carbon"[\s\S]{0,800}?srp: 1855000[\s\S]{0,1400}?sourceUrl: "https:\/\/www\.kawasakileisurebikes\.ph\/motorcycles\/supersports\/ninja-h2-carbon\//,
+  /id: "kawasaki-ninja-h2"[\s\S]{0,500}?model: "Ninja H2 Carbon"[\s\S]{0,800}?srp: 1917200[\s\S]{0,1400}?sourceUrl: "https:\/\/www\.kawasakileisurebikes\.ph\/motorcycles\/supersports\/ninja-h2-carbon\//,
   "Kawasaki Ninja H2 canonical must display the current Philippine Ninja H2 Carbon name and source."
 );
 requireText(
@@ -201,15 +201,15 @@ for (const id of [
   requireText(kawasakiExpansion, `id: "${id}"`, `Kawasaki expansion missing verified current model: ${id}`);
 }
 for (const sourcePath of [
-  "/motorcycles/sports/ninja-650/",
-  "/motorcycles/sports/z650/",
-  "/motorcycles/sports/z900-standard/",
-  "/motorcycles/supersports/z-h2/",
-  "/motorcycles/versys/versys-650/",
-  "/motorcycles/cruisers/vulcan-s/",
-  "/motorcycles/cruisers/eliminator/"
+  "https://www.kawasaki-lifestyle.com/en/motorcycles/ninja/ninja-650-2026.html",
+  "https://www.kawasaki-lifestyle.com/en/motorcycles/z/z650-2024.html",
+  "https://moto.yugatech.com/motorcycle/kawasaki-motorcycle-price-list-philippines-2026/",
+  "https://www.kawasaki-lifestyle.com/en/motorcycles/z/z-h2-2024.html",
+  "https://www.kawasaki-lifestyle.com/en/motorcycles/versys/versys-650-2026.html",
+  "https://www.kawasaki-lifestyle.com/en/motorcycles/vulcan/vulcan-s-2026.html",
+  "https://www.kawasaki-lifestyle.com/en/motorcycles/eliminator/eliminator-500-2026.html"
 ]) {
-  requireText(kawasakiExpansion, sourcePath, `Kawasaki expansion missing current Philippine manufacturer source: ${sourcePath}`);
+  requireText(kawasakiExpansion, sourcePath, `Kawasaki expansion missing reviewed Philippine price source: ${sourcePath}`);
 }
 for (const token of [
   'useSearchParams',

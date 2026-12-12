@@ -19,7 +19,7 @@ for (const token of [
   'groundClearanceMm: 131',
   'marketPriceHighPhp: 90000',
   'Matte Cyber Grape Metallic',
-  'marketPriceCheckedAt: "2026-10-03"'
+  'marketPriceCheckedAt: "2026-12-11"'
 ]) {
   if (!data.includes(token)) errors.push(`Click125 current-data guard missing: ${token}`);
 }
